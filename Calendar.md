@@ -1,5 +1,3 @@
-# CP3402 Calendar (13 weeks)
-
 
 **Note:** This calendar is for both Internal and External students, with the only difference being that internal students have their prac in the week following the related lecture (necessary due to timetable restrictions) whereas external students complete the prac in the same week.
 
@@ -8,27 +6,24 @@
 The weekly schedule is planned so that you (in order):
 
 1. **Watch** - Attend/watch the lecture
-2. **Prepare** - Watch the preparation videos (or do explicit learning)
+2. **Learn** - Watch the learning videos (or do other explicit learning) and record your learning in your journal
 3. **Do** - Complete the practical task/s
 
-> _For example, the preparation videos/courses listed for Week 5 should be watched following the Week 5 lecture (live or video)._
+> For example, the learning videos/courses listed for Week 5 should be watched following the Week 5 lecture (live or video).
 
 ### Lectures
-Lecture notes (PowerPoint files) can be found on [LearnJCU](https://learnjcu.jcu.edu.au).
+PowerPoint lecture notes and video recordings can all be found on [LearnJCU](https://learnjcu.jcu.edu.au).
 
 ### Practical Submissions
 Each week, you will receive a mark for participating in these practical sessions effectively and achieving the goals (tasks) set for you.
 
 * **Internal students:** ensure that you show your journal entry to your tutor before you leave the practical class.
-* **External students:** ensure that you upload evidence of your work before the end of the week.
+* **External students:** ensure that you upload your journal entry before the end of the week.
 
 
 # Quick Links
-**Weeks:** | [1](#week-1) | [2](#week-2) | [3](#week-3) | [4](#week-4) | [5](#week-5) | [6](#week-6) | [7](#week-7) | [8](#week-8) | [9](#week-9) | [10](#week-10) | [11](#week-11) | [12](#week-12) | [13](#week-13) |
+**Weeks:** | [1](#week-1) | [2](#week-2) | [3](#week-3) | [4](#week-4) | [5](#week-5) | [6](#week-6) | [7](#week-7) | [8](#week-8) | [9](#week-9) | [10](#week-10) | [11](#week-11) | [12](#week-12) | [13](#week-13) | [Practicals](#practicals) 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-
-|[Practicals](#practicals) | [Resources](#resources) |
-| --- | --- |
 
 
 ## Week 1 - Subject Intro & Web Design Basics
@@ -162,7 +157,7 @@ Each week, you will receive a mark for participating in these practical sessions
 
 | Internal	| External	|
 | :---------:	| :-----:		|
-| [Group Project Work](#pracs-7-10---group-project-work) | [Presentation Rehearsals](#prac-11---presentation-rehearsals) |
+| [Group Project Work](#pracs-7-10---group-project-work) | [Group Project Work](#pracs-7-10---group-project-work) |
 
 ## Week 12 - Presentation Skills
 **Starting:** _18/05_<br>
@@ -172,7 +167,7 @@ Each week, you will receive a mark for participating in these practical sessions
 
 | Internal	| External	|
 | :---------:	| :-----:		|
-| [Presentation Rehearsals](#prac-11---presentation-rehearsals)| [Presentations!](#prac-12---presentations) |
+| [Presentation Rehearsals](#prac-11---presentation-rehearsals)| [Presentation Rehearsals](#prac-11---presentation-rehearsals) |
 
 ## Week 13 - Web Careers in the Modern IT Industry
 **Starting:** _25/05_<br>
@@ -182,7 +177,7 @@ Each week, you will receive a mark for participating in these practical sessions
 
 | Internal	| External	|
 | :---------:	| :-----:		|
-| [Presentations!](#prac-12---presentations)| N/A|
+| [Presentations!](#prac-12---presentations)| [Presentations due](#prac-12---presentations) |
 
 
 # Practicals
@@ -201,7 +196,7 @@ Consider the content and design that your site would need to be able to achieve 
 Part of this subject is for you to get used to evaluating, choosing and using site hosting.
 
 To get you started, we have arranged a **ONE TIME ONLY** deal with SiteGround. You can [sign up for a free account with your JCU email now](https://www.siteground.com/studentsprogram). 
-**NOTE:** If you have used SiteGround's free offer before, you can not use it again without paying. See [Resources](#resources) for other options.
+**NOTE:** If you have used SiteGround's free offer before, you can not use it again without paying. See [Resources](resources) for other options.
 
 _Publish_ your simple site in a folder called _startup_  
 For more details on publishing to SiteGround, see their [tutorials](https://www.siteground.com/tutorials/).
@@ -357,60 +352,6 @@ Remember to plan and practise a _realistic demonstration_.
 
 See the assignment document for details. There is no mark for the final practical, only for the presentation.
 
-
-# Resources
-
-## LinkedIn Learning
-At [https://www.linkedin.com/learning/](https://www.linkedin.com/learning/), you will find most of the WordPress resources you will need in the subject, and more. Make sure that you schedule your time each week to watch and practise.
-
-## Vagrant
-[Vagrant](http://vagrantup.com) is a fabulous tool for configuring and running Virtual Environments on your local computer. To use it, you will need [VirtualBox](https://www.virtualbox.org/).
-
-Here are some things to get started with (install):
-
-*   First, [here's a good overview of Vagrant, VVV and VV](https://webdevstudios.com/2015/01/14/getting-started-vagrant-vvv-local-development/)
-*   3 popular Vagrant configurations for Wordpress are:
-    *   WPDistillery: [https://wpdistillery.org/](https://wpdistillery.org/) (uses ScotchBox)
-    *   Lindsay's version of WPDistillery customised to use http://localhost:8080 for use in JCU's Mac labs: [https://github.com/lindsaymarkward/WPDistillery](https://github.com/lindsaymarkward/WPDistillery)
-    *   VCCW: [http://vccw.cc/](http://vccw.cc/)
-    *   VVV: [https://github.com/Varying-Vagrant-Vagrants/VVV](https://github.com/Varying-Vagrant-Vagrants/VVV) and VV Site Wizard: [https://github.com/bradp/vv](https://github.com/bradp/vv), Add-on Dashboard for VVV: [https://github.com/topdown/VVV-Dashboard](https://github.com/topdown/VVV-Dashboard)
-*   Here's Lindsay's [Vagrant project for running WordPress on AWS](https://github.com/lindsaymarkward/awswordpress) (see the README for more details)
-*   **WordMove**: a handy tool for copying (deploying) from your Vagrant localhost environment to another (staging/production) site: [https://github.com/welaika/wordmove](https://github.com/welaika/wordmove)  
-    You install this IN Vagrant - after `vagrant ssh`  
-
-    **Note:** if you are using VVV with ruby 2.4, you need to run `rvm group add rvm "$USER"` then log out and back in again _before_ installing wordmove.  
-    If you get an error something like `"sql_adapter.rb:44:in gsub!': invalid byte sequence in US-ASCII"`, edit your `.profile` file as described in the [Wordmove wiki](https://github.com/welaika/wordmove/wiki/invalid-byte-sequence-in-UTF-8-while-pushing---pulling-db)</div>
-
-*   Mac GUI for managing Vagrant boxes: [http://vagrantmanager.com](http://vagrantmanager.com)
-*   And a popular Vagrant box for a more generic Web server (LAMP stack; no CMS installed): [https://github.com/scotch-io/scotch-box](https://github.com/scotch-io/scotch-box)
-
-## Development and Deployment Workflows
-
-Here are some useful articles about WordPress development-deployment workflows:
-
-*   [https://zach-adams.com/2014/09/ultimate-wordpress-development-workflow/](https://zach-adams.com/2014/09/ultimate-wordpress-development-workflow/) (Vagrant (VVV) and WordMove)
-*   [http://roketco.com/log/the-ultimate-workflow-guide-for-teams-building-wordpress-sites-with-acf-timber-foundation-and-local-machines-with-remote-servers-through-vagrant-and-git/](http://roketco.com/log/the-ultimate-workflow-guide-for-teams-building-wordpress-sites-with-acf-timber-foundation-and-local-machines-with-remote-servers-through-vagrant-and-git/) (which references the WP-Sync-DB plugin: [https://github.com/wp-sync-db/wp-sync-db](https://github.com/wp-sync-db/wp-sync-db))
-
-## Database Tools
-
-*   [(Mac only) Sequel Pro](https://www.sequelpro.com/)
-*   [(Windows and Mac) MySql Workbench](https://dev.mysql.com/downloads/workbench)
-
-## Hosting
-
-Here are some free options for Web hosting suitable for your CMS sites.
-
-*   [SiteGround](https://www.siteground.com/studentsprogram) (sign up for a free account with your JCU email, but if you have used their free offer before, you can not use it again without paying).  
-    Features one-click WordPress and Joomla installations.  
-    See: [how to set up SSH](https://www.siteground.com/tutorials/ssh)
-*   [AWS - Amazon Web Services](https://aws.amazon.com/education/awseducate) (and [some tips about using the free tier](http://www.hackpundit.com/aws-free-tier-usage-facts/))
-*   [Digital Ocean - free via this GitHub Education Pack](https://education.github.com/pack)
-*   [Google Cloud Platform](https://cloud.google.com/free)  
-    Google have provided student coupons worth $50: [Student Coupon Retrieval Link here](http://google.force.com/GCPEDU?cid=Jf9Z5yUP19dI0gkE7mLNgPlXYmt4SiHkyJyBa43ejFz%2BA06xkCoNWz4NcJNPfkrH/)  
-    You will be asked for a name and email address, which needs to match the @my.jcu.edu.au domain. A confirmation email will be sent to you with a coupon code.
-
-
-_Please note that the sequence of some topics may change due to availability of staff, resources or due to unforeseen circumstances._
 
 [Jump To Top](#cp3402-calendar)
 
