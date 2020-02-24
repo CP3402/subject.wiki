@@ -61,7 +61,6 @@ Each week, you will receive a mark for participating in these practical sessions
 
 ## Week 4 - Development and deployment workflows
 **Starting:** _16/03_<br>
-**Lecture:** __<br>
 **Relevance to Assessment:** _Assignments, Practicals, Presentation_<br>
 **Learning Resources:**
 
