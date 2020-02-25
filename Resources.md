@@ -47,5 +47,5 @@ Here are some free options for Web hosting suitable for your CMS sites.
 *   [AWS - Amazon Web Services](https://aws.amazon.com/education/awseducate) (and [some tips about using the free tier](http://www.hackpundit.com/aws-free-tier-usage-facts/))
 *   [Digital Ocean - free via this GitHub Education Pack](https://education.github.com/pack)
 *   [Google Cloud Platform](https://cloud.google.com/free)  
-    Google have provided student coupons worth $50: [Student Coupon Retrieval Link here](http://google.force.com/GCPEDU?cid=Jf9Z5yUP19dI0gkE7mLNgPlXYmt4SiHkyJyBa43ejFz%2BA06xkCoNWz4NcJNPfkrH/)  
-    You will be asked for a name and email address, which needs to match the @my.jcu.edu.au domain. A confirmation email will be sent to you with a coupon code.
+    Google have provided student coupons worth $50 USD: [Student Coupon Retrieval Link here](https://google.secure.force.com/GCPEDU?cid=W4S6Bwqnr2WZ2wcC7Y%2FwnVCFzPxn5QKxcriONv16zLlPb8lzjNCOd3gH%2FMXY6Wb%2B)    
+    You will be asked for a name and email address, which needs to match the @my.jcu.edu.au domain. An email will be sent to you to confirm these details before a coupon is sent to you. 
