@@ -2,6 +2,8 @@
 ## Learning Resources
 At [https://www.linkedin.com/learning/](https://www.linkedin.com/learning/), you will find most of the WordPress learning resources you will need in the subject, and more. Make sure that you schedule your time each week to watch and practise.
 
+- [Playlist of most/all recommended courses](https://www.linkedin.com/learning/collections/6574824059899559936?u=2223545)
+
 ## Vagrant
 [Vagrant](http://vagrantup.com) is a fabulous tool for configuring and running Virtual Environments on your local computer. To use it, you will need [VirtualBox](https://www.virtualbox.org/).
 
