@@ -228,7 +228,8 @@ You can re-use everything from the site you made last week in Joomla, so this ta
 **Group formation:** Soon, you will start work on your major group project, and so we need to form your groups. You are free to choose your own groups (of 4-5 people), but this week we will complete a "job interview style" exercise to try and enhance our chances of choosing well.  
 **External students:** do this via public Slack messages in #externalcp3402  
 **Internal students:** meet with everyone else in the class (round robin style) and conduct a **one minute** interview, taking notes.  
-Think about questions that could help you probe for attributes of good group members... working style, availablility, diligence, shared expectations...
+Think about questions that could help you probe for attributes of good group members... working style, availablility, diligence, shared expectations...  
+You need to take notes and record your findings and experience in your learning journal.
 
 
 ## Prac 4 - Local Development & Deployment
