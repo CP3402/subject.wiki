@@ -4,6 +4,19 @@ At [https://www.linkedin.com/learning/](https://www.linkedin.com/learning/), you
 
 - [Playlist of most/all recommended courses](https://www.linkedin.com/learning/collections/6574824059899559936?u=2223545)
 
+## Hosting
+
+Here are some free options for Web hosting suitable for your CMS sites.
+
+*   [SiteGround](https://www.siteground.com/studentsprogram) (sign up for a free account with your JCU email, but if you have used their free offer before, you can not use it again without paying).  
+    Features one-click WordPress and Joomla installations.  
+    See: [how to set up SSH](https://www.siteground.com/tutorials/ssh)
+*   [AWS - Amazon Web Services](https://aws.amazon.com/education/awseducate) (and [some tips about using the free tier](http://www.hackpundit.com/aws-free-tier-usage-facts/))
+*   [Digital Ocean - free via this GitHub Education Pack](https://education.github.com/pack)
+*   [Google Cloud Platform](https://cloud.google.com/free)  
+    Google have provided student coupons worth $50 USD: [Student Coupon Retrieval Link here](https://google.secure.force.com/GCPEDU?cid=W4S6Bwqnr2WZ2wcC7Y%2FwnVCFzPxn5QKxcriONv16zLlPb8lzjNCOd3gH%2FMXY6Wb%2B)    
+    You will be asked for a name and email address, which needs to match the @my.jcu.edu.au domain. An email will be sent to you to confirm these details before a coupon is sent to you. 
+
 ## Vagrant
 [Vagrant](http://vagrantup.com) is a fabulous tool for configuring and running Virtual Environments on your local computer. To use it, you will need [VirtualBox](https://www.virtualbox.org/).
 
@@ -37,15 +50,3 @@ Here are some useful articles about WordPress development-deployment workflows:
 *   [(Mac only) Sequel Pro](https://www.sequelpro.com/)
 *   [(Windows and Mac) MySql Workbench](https://dev.mysql.com/downloads/workbench)
 
-## Hosting
-
-Here are some free options for Web hosting suitable for your CMS sites.
-
-*   [SiteGround](https://www.siteground.com/studentsprogram) (sign up for a free account with your JCU email, but if you have used their free offer before, you can not use it again without paying).  
-    Features one-click WordPress and Joomla installations.  
-    See: [how to set up SSH](https://www.siteground.com/tutorials/ssh)
-*   [AWS - Amazon Web Services](https://aws.amazon.com/education/awseducate) (and [some tips about using the free tier](http://www.hackpundit.com/aws-free-tier-usage-facts/))
-*   [Digital Ocean - free via this GitHub Education Pack](https://education.github.com/pack)
-*   [Google Cloud Platform](https://cloud.google.com/free)  
-    Google have provided student coupons worth $50 USD: [Student Coupon Retrieval Link here](https://google.secure.force.com/GCPEDU?cid=W4S6Bwqnr2WZ2wcC7Y%2FwnVCFzPxn5QKxcriONv16zLlPb8lzjNCOd3gH%2FMXY6Wb%2B)    
-    You will be asked for a name and email address, which needs to match the @my.jcu.edu.au domain. An email will be sent to you to confirm these details before a coupon is sent to you. 
