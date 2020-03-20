@@ -17,7 +17,7 @@ Here are some free options for Web hosting suitable for your CMS sites.
     Google have provided student coupons worth $50 USD: [Student Coupon Retrieval Link here](https://google.secure.force.com/GCPEDU?cid=W4S6Bwqnr2WZ2wcC7Y%2FwnVCFzPxn5QKxcriONv16zLlPb8lzjNCOd3gH%2FMXY6Wb%2B)    
     You will be asked for a name and email address, which needs to match the @my.jcu.edu.au domain. An email will be sent to you to confirm these details before a coupon is sent to you. 
 
-## Vagrant
+## Vagrant for VMs
 [Vagrant](http://vagrantup.com) is a fabulous tool for configuring and running Virtual Environments on your local computer. To use it, you will need [VirtualBox](https://www.virtualbox.org/).
 
 Here are some things to get started with (install):
@@ -50,3 +50,8 @@ Here are some useful articles about WordPress development-deployment workflows:
 *   [(Mac only) Sequel Pro](https://www.sequelpro.com/)
 *   [(Windows and Mac) MySql Workbench](https://dev.mysql.com/downloads/workbench)
 
+## Project Management
+
+* [Trello](https://trello.com)
+* [GitHub Projects](https://github.com/features/project-management/)
+* [Atlassian tools like Jira](https://www.atlassian.com/software/free)
