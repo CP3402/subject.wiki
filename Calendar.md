@@ -1,5 +1,8 @@
 # CP3402 Calendar (13 weeks)
 
+# Quick Links
+**Weeks:** | [1](#week-1---subject-intro--web-design-basics) | [2](#week-2---overview-of-cmss) | [3](#week-3---wordpress-installation-settings-content-navigation-using-themes-and-plugins) | [4](#week-4---development-and-deployment-workflows) | [5](#week-5---wordpress-developing-child-themes) | [6](#week-6---projectclient-introduction-group-project-management) | [7](#week-7---php-programming) | [8](#week-8---wordpress-developing-custom-themes) | [9](#week-9---css-pre-processing-with-sass) | [10](#week-10---ux-user-experience-design) | [11](#week-11---securing-wordpress) | [12](#week-12---presentation-skills) | [13](#week-13---web-careers-in-the-modern-it-industry) | [Practicals](#practicals) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
 **Note:** This calendar is for both Internal and External students, with the only difference being that internal students have their prac in the week following the related lecture (necessary due to timetable restrictions) whereas external students complete the prac in the same week.
 
@@ -32,10 +35,6 @@ For each week, complete an entry that includes at least the following (you could
 - Estimated Hours
 - Content Insights
 - Career or Employability Insights
-
-# Quick Links
-**Weeks:** | [1](#week-1---subject-intro--web-design-basics) | [2](#week-2---overview-of-cmss) | [3](#week-3---wordpress-installation-settings-content-navigation-using-themes-and-plugins) | [4](#week-4---development-and-deployment-workflows) | [5](#week-5---wordpress-developing-child-themes) | [6](#week-6---projectclient-introduction-group-project-management) | [7](#week-7---php-programming) | [8](#week-8---wordpress-developing-custom-themes) | [9](#week-9---css-pre-processing-with-sass) | [10](#week-10---ux-user-experience-design) | [11](#week-11---securing-wordpress) | [12](#week-12---presentation-skills) | [13](#week-13---web-careers-in-the-modern-it-industry) | [Practicals](#practicals) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
 
 ## Week 1 - Subject Intro & Web Design Basics
