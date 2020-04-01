@@ -1,11 +1,16 @@
 # CP3402 Calendar (13 weeks)
 
+*Updated for COVID-19 interruption; pause week and 12-week study period*
+
+
 **Weeks:** | [1](#week-1---subject-intro--web-design-basics) | [2](#week-2---overview-of-cmss) | [3](#week-3---wordpress-installation-settings-content-navigation-using-themes-and-plugins) | [4](#week-4---development-and-deployment-workflows) | [5](#week-5---wordpress-developing-child-themes) | [6](#week-6---projectclient-introduction-group-project-management) | [7](#week-7---php-programming) | [8](#week-8---wordpress-developing-custom-themes) | [9](#week-9---css-pre-processing-with-sass) | [10](#week-10---ux-user-experience-design) | [11](#week-11---securing-wordpress) | [12](#week-12---presentation-skills) | [13](#week-13---web-careers-in-the-modern-it-industry) | [Practicals](#practicals) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
 **Note:** This calendar is for both Internal and External students, with the only difference being that internal students have their prac in the week following the related lecture (necessary due to timetable restrictions) whereas external students complete the prac in the same week.
 
 > For example, internal students should complete prac 1 in week 2 whilst external students should complete prac 1 in week 1.
+
+*But due to the pause week, these come into alignment from week/prac 6.*
 
 The weekly schedule is planned so that you (in order):
 
@@ -21,12 +26,12 @@ PowerPoint lecture notes and video recordings can all be found on [LearnJCU](htt
 ## Practical Submissions
 Each week, you will receive a mark for participating in these practical sessions effectively and achieving the goals (tasks) set for you.
 
-* **Internal students:** ensure that you show your journal entry to your tutor before you leave the practical class.
-* **External students:** ensure that you upload your journal entry before the end of the week.
+Ensure that you upload your practical work and complete your journal entry before the end of the week.
 
 ### Learning Journal Contents:
 
-For each week, complete an entry that includes at least the following (you could use one big table or different organisations, but include these points):
+One good way to complete your learning journal is with a PebblePad ePortfolio (NOT Journal Entry), with a new tab for each week.  
+For each week, complete an entry that includes at least the following sections:
 
 - Week
 - Learning Activities
@@ -83,7 +88,7 @@ For each week, complete an entry that includes at least the following (you could
 | [WordPress CMS & Group Interviews](#prac-3---wordpress-cms--group-interviews) | [Local Development & Deployment](#prac-4---local-development--deployment) 		|
 
 ## Week 5 - WordPress: Developing Child Themes
-**Starting:** _23/03_<br>
+**Starting:** _30/03_<br>
 **Relevance to Assessment:** _Assignments, Practicals_<br>
 **Learning Resources:** 
 
@@ -97,96 +102,74 @@ For each week, complete an entry that includes at least the following (you could
 | [Local Development & Deployment](#prac-4---local-development--deployment) | [WordPress Child Themes](#prac-5---wordpress-child-themes) |
 
 ## Week 6 - Project/client introduction, group project management
-**Starting:** _30/03_<br>
+**Starting:** _06/04_<br>
 **Relevance to Assessment:** _Assignments, Practicals_<br>
 **Learning Resources:** [Having daily stand-up meetings](https://www.linkedin.com/learning/agile-at-work-driving-productive-agile-meetings/having-daily-stand-up-meetings-2?u=2223545)<br>
 **Practical:** _(Select link below according to your attendance mode)_
 
 | Internal	| External	|
 | :---------:	| :-----:		|
-| [WordPress Child Themes](#prac-5---wordpress-child-themes) | [Group Setup](#prac-6---group-setup) |
+| [WordPress Child Themes](#prac-5---wordpress-child-themes) AND [Group Setup](#prac-6---group-setup) | [Group Setup](#prac-6---group-setup) |
 
 ## Week 7 - PHP Programming
-**Starting:** _06/04_<br>
+**Starting:** _13/04_<br>
 **Relevance to Assessment:** _Assignments, Practicals_<br>
 **Learning Resources:** 
 
 * [Introducing PHP](https://www.linkedin.com/learning/learning-php-2/welcome?u=2223545)
 * [PHP with MySQL Essential Training](https://www.linkedin.com/learning/php-with-mysql-essential-training-1-the-basics/welcome?u=2223545)
 
-**Practical:** _(Select link below according to your attendance mode)_
-
-| Internal	| External	|
-| :---------:	| :-----:		|
-| [Group Setup](#prac-6---group-setup) | [PHP](#prac-7---php)<br> & <br>[Group Project Work](#pracs-7-10---group-project-work) |
+**Practical:** 
+[PHP](#prac-7---php) & [Group Project Work](#pracs-7-10---group-project-work)  
+(Internal and External students are now the same)  
 
 ## Week 8 - WordPress: Developing Custom Themes
-**Starting:** _13/04_<br>
+**Starting:** _20/04_<br>
 **Relevance to Assessment:** _Assignments, Practicals_<br>
 **Learning Resources:** 
 
 * [WordPress: Building Themes from Scratch Using Underscores](https://www.lynda.com/WordPress-tutorials/WordPress-Building-Themes-from-Scratch-Using-Underscores/491704-2.html)
 * [DRY Development](https://www.lynda.com/WordPress-tutorials/WordPress-Developer-Tips-DRY-Development/174281-2.html)
 
-**Practical:** _(Select link below according to your attendance mode)_
+**Practical:** 
+[Group Project Work](#pracs-7-10---group-project-work)
 
-| Internal	| External	|
-| :---------:	| :-----:		|
-| [PHP](#prac-7---php)<br>&<br>[Group Project Work](#pracs-7-10---group-project-work)|[Group Project Work](#pracs-7-10---group-project-work)|
+## Lecture Recess (27/04)
 
 ## Week 9 - CSS pre-processing with Sass
-**Starting:** _27/04_<br>
+**Starting:** _04/05_<br>
 **Relevance to Assessment:** _Assignments, Practicals_<br>
 **Learning Resources:** [Sass Essential Training](https://www.linkedin.com/learning/sass-essential-training/understanding-sass?u=2223545)<br>
-**Practical:** _(Select link below according to your attendance mode)_
-
-| Internal	| External	|
-| :---------:	| :-----:		|
-| [Group Project Work](#pracs-7-10---group-project-work)| [Sass](#prac-9---sass)<br>&<br>[Group Project Work](#pracs-7-10---group-project-work)|[Group Project Work](#pracs-7-10---group-project-work)|
+**Practical:** 
+[Sass](#prac-9---sass) & [Group Project Work](#pracs-7-10---group-project-work)
 
 ## Week 10 - UX (User Experience) Design
-**Starting:** _04/05_<br>
+**Starting:** _11/05_<br>
 **Relevance to Assessment:** _Assignments, Practicals_<br>
 **Learning Resources:** 
 
 * [User Experience for Web Design](https://www.linkedin.com/learning/user-experience-for-web-design/welcome?u=2223545)
 * [UX Foundations: Information Architecture](https://www.linkedin.com/learning/ux-foundations-information-architecture/welcome?u=2223545)
 
-**Practical:** _(Select link below according to your attendance mode)_
-
-| Internal	| External	|
-| :---------:	| :-----:		|
-| [Sass](#prac-9---sass)<br>&<br>[Group Project Work](#pracs-7-10---group-project-work)|[Group Project Work](#pracs-7-10---group-project-work) | [Group Project Work](#pracs-7-10---group-project-work) |
+**Practical:** 
+[Group Project Work](#pracs-7-10---group-project-work)
 
 ## Week 11 - Securing WordPress
-**Starting:** _11/05_<br>
-**Relevance to Assessment:** _Assignments, Practicals_<br>
-**Learning Resources:** [WordPress: Developing Secure Sites](https://www.linkedin.com/learning/wordpress-developing-secure-sites/welcome?u=2223545)<br>
-**Practical:** _(Select link below according to your attendance mode)_
-
-| Internal	| External	|
-| :---------:	| :-----:		|
-| [Group Project Work](#pracs-7-10---group-project-work) | [Group Project Work](#pracs-7-10---group-project-work) |
-
-## Week 12 - Presentation Skills
 **Starting:** _18/05_<br>
 **Relevance to Assessment:** _Assignments, Practicals_<br>
-**Learning Resources:** [Learning Graphic Design: Presentations](https://www.linkedin.com/learning/learning-graphic-design-presentations/welcome?u=2223545)<br>
-**Practical:** _(Select link below according to your attendance mode)_
+**Learning Resources:** [WordPress: Developing Secure Sites](https://www.linkedin.com/learning/wordpress-developing-secure-sites/welcome?u=2223545)<br>
+**Practical:** 
+[Group Project Work](#pracs-7-10---group-project-work) 
 
-| Internal	| External	|
-| :---------:	| :-----:		|
-| [Presentation Rehearsals](#prac-11---presentation-rehearsals)| [Presentation Rehearsals](#prac-11---presentation-rehearsals) |
-
-## Week 13 - Web Careers in the Modern IT Industry
+## Week 12 - Presentation Skills
 **Starting:** _25/05_<br>
-**Relevance to Assessment:** _Presentation_<br>
-**Learning Resources:** [Web Career Clinic](https://www.linkedin.com/learning/web-career-clinic/welcome?u=2223545)<br>
-**Practical:** _(Select link below according to your attendance mode)_
+**Relevance to Assessment:** _Assignments, Practicals_<br>
+**Learning Resources:** [Learning Graphic Design: Presentations](https://www.linkedin.com/learning/learning-graphic-design-presentations/welcome?u=2223545)<br>
+**Practical:** 
+[Presentation Rehearsals](#prac-11---presentation-rehearsals) 
 
-| Internal	| External	|
-| :---------:	| :-----:		|
-| [Presentations!](#prac-12---presentations)| [Presentations due](#prac-12---presentations) |
+## Bonus :)
+**Learning Resources:** [Web Career Clinic](https://www.linkedin.com/learning/web-career-clinic/welcome?u=2223545)<br>
 
 
 # Practicals
@@ -358,9 +341,7 @@ Aim to run through your presentation 3 times. After each time, discuss the areas
 
 Remember to plan and practise a _realistic demonstration_.
 
-## Prac 12 - Presentations!
-
-See the assignment document for details. There is no mark for the final practical, only for the presentation.
+See the assignment document for all presentation details. 
 
 
 © Lindsay Ward, [James Cook University](http://www.jcu.edu.au/) 
