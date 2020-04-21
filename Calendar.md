@@ -128,7 +128,7 @@ For each week, complete an entry that includes at least the following sections:
 **Relevance to Assessment:** _Assignments, Practicals_<br>
 **Learning Resources:** 
 
-* [WordPress: Building Themes from Scratch Using Underscores](https://www.lynda.com/WordPress-tutorials/WordPress-Building-Themes-from-Scratch-Using-Underscores/491704-2.html)
+* [WordPress: Building Themes from Scratch Using Underscores](https://www.linkedin.com/learning/wordpress-building-themes-from-scratch-using-underscores-2/welcome) or [WordPress: Building Progressive Themes with WP Rig](https://www.linkedin.com/learning/wordpress-building-progressive-themes-with-wp-rig-2)
 * [DRY Development](https://www.lynda.com/WordPress-tutorials/WordPress-Developer-Tips-DRY-Development/174281-2.html)
 
 **Practical:** 
