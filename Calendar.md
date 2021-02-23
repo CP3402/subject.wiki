@@ -40,27 +40,21 @@ For each week, complete an entry that includes at least the following sections:
 **Starting:** _22/02_  
 **Relevance to Assessment:** _Assignments, Practicals_  
 **Learning Resources:** [Introduction to Web Design and Development](https://www.linkedin.com/learning/introduction-to-web-design-and-development/welcome?u=2223545)  
-**Practical:**  
-
-[Basic Web Design](#prac-1---basic-web-design)
+**Practical:** [Basic Web Design](#prac-1---basic-web-design)
 
 ## Week 2 - Overview of CMSs
 
 **Starting:** _01/03_  
 **Relevance to Assessment:** _Assignments, Practicals_  
 **Learning Resources:** [WordPress Essential Training](https://www.linkedin.com/learning/wordpress-5-essential-training/wordpress-an-introduction?u=2223545)  
-**Practical:**  
-
-[Joomla CMS](#prac-2---joomla-cms)
+**Practical:** [Joomla CMS](#prac-2---joomla-cms)
 
 ## Week 3 - WordPress: installation, settings, content, navigation, using themes and plugins
 
 **Starting:** _08/03_  
 **Relevance to Assessment:** _Assignments, Practicals_  
 **Learning Resources:** [WordPress Workflows](https://www.linkedin.com/learning/wordpress-workflows-2015/welcome?u=2223545)  
-**Practical:**  
-
-[WordPress CMS & Group Interviews](#prac-3---wordpress-cms--group-interviews)
+**Practical:** [WordPress CMS & Group Interviews](#prac-3---wordpress-cms--group-interviews)
 
 ## Week 4 - Development and deployment workflows
 
@@ -72,9 +66,7 @@ For each week, complete an entry that includes at least the following sections:
 - [Version Control for Everyone](https://www.linkedin.com/learning/version-control-for-everyone-2/version-control-it-s-not-just-for-programmers?u=2223545)
 - [Migrating WordPress with WP Migrate DB and DB pro](https://www.linkedin.com/learning/migrating-wordpress-with-wp-migrate-db-and-db-pro/welcome?u=2223545)
 
-**Practical:**  
-
-[Local Development & Deployment](#prac-4---local-development--deployment)
+**Practical:** [Local Development & Deployment](#prac-4---local-development--deployment)
 
 ## Week 5 - WordPress: Developing Child Themes
 
@@ -85,17 +77,14 @@ For each week, complete an entry that includes at least the following sections:
 - [WordPress: Building Child Themes](https://www.linkedin.com/learning/wordpress-building-child-themes-3/level-up-to-wordpress-developer?u=2223545)
 - [Design Responsive WordPress Themes in the Browser](https://www.linkedin.com/learning/learning-responsive-web-design-in-the-browser/design-responsive-wordpress-themes-in-the-browser?u=2223545)
 
-**Practical:**  
-
-[WordPress Child Themes](#prac-5---wordpress-child-themes)
+**Practical:** [WordPress Child Themes](#prac-5---wordpress-child-themes)
 
 ## Week 6 - Project/client introduction, group project management
 
 **Starting:** _29/03_  
 **Relevance to Assessment:** _Assignments, Practicals_  
 **Learning Resources:** [Having daily stand-up meetings](https://www.linkedin.com/learning/agile-at-work-driving-productive-agile-meetings/having-daily-stand-up-meetings-2?u=2223545)  
-**Practical:**  
-[Group Setup](#prac-6---group-setup)
+**Practical:** [Group Setup](#prac-6---group-setup)
 
 ## Lecture Recess (05/04)
 
@@ -108,8 +97,7 @@ For each week, complete an entry that includes at least the following sections:
 - [Introducing PHP](https://www.linkedin.com/learning/learning-php-2/welcome?u=2223545)
 - [PHP with MySQL Essential Training](https://www.linkedin.com/learning/php-with-mysql-essential-training-1-the-basics/welcome?u=2223545)
 
-**Practical:**
-[PHP](#prac-7---php) & [Group Project Work](#pracs-7-10---group-project-work)  
+**Practical:** [PHP](#prac-7---php) & [Group Project Work](#pracs-7-10---group-project-work)  
 
 ## Week 8 - WordPress: Developing Custom Themes
 
@@ -120,16 +108,14 @@ For each week, complete an entry that includes at least the following sections:
 - [WordPress: Building Themes from Scratch Using Underscores](https://www.linkedin.com/learning/wordpress-building-themes-from-scratch-using-underscores-2/welcome) or [WordPress: Building Progressive Themes with WP Rig](https://www.linkedin.com/learning/wordpress-building-progressive-themes-with-wp-rig-2)
 - [DRY Development](https://www.lynda.com/WordPress-tutorials/WordPress-Developer-Tips-DRY-Development/174281-2.html)
 
-**Practical:**
-[Group Project Work](#pracs-7-10---group-project-work)
+**Practical:** [Group Project Work](#pracs-7-10---group-project-work)
 
 ## Week 9 - CSS pre-processing with Sass
 
 **Starting:** _26/04_  
 **Relevance to Assessment:** _Assignments, Practicals_  
 **Learning Resources:** [Sass Essential Training](https://www.linkedin.com/learning/sass-essential-training/understanding-sass?u=2223545)  
-**Practical:**
-[Sass](#prac-9---sass) & [Group Project Work](#pracs-7-10---group-project-work)
+**Practical:** [Sass](#prac-9---sass) & [Group Project Work](#pracs-7-10---group-project-work)
 
 ## Week 10 - UX (User Experience) Design
 
@@ -140,24 +126,21 @@ For each week, complete an entry that includes at least the following sections:
 - [User Experience for Web Design](https://www.linkedin.com/learning/user-experience-for-web-design/welcome?u=2223545)
 - [UX Foundations: Information Architecture](https://www.linkedin.com/learning/ux-foundations-information-architecture/welcome?u=2223545)
 
-**Practical:**
-[Group Project Work](#pracs-7-10---group-project-work)
+**Practical:** [Group Project Work](#pracs-7-10---group-project-work)
 
 ## Week 11 - Securing WordPress
 
 **Starting:** _10/05_  
 **Relevance to Assessment:** _Assignments, Practicals_  
 **Learning Resources:** [WordPress: Developing Secure Sites](https://www.linkedin.com/learning/wordpress-developing-secure-sites/welcome?u=2223545)  
-**Practical:**
-[Group Project Work](#pracs-7-10---group-project-work)
+**Practical:** [Group Project Work](#pracs-7-10---group-project-work)
 
 ## Week 12 - Presentation Skills
 
 **Starting:** _17/05_  
 **Relevance to Assessment:** _Assignments, Practicals_  
 **Learning Resources:** [Learning Graphic Design: Presentations](https://www.linkedin.com/learning/learning-graphic-design-presentations/welcome?u=2223545)  
-**Practical:**
-[Presentation Rehearsals](#prac-11---presentation-rehearsals)
+**Practical:** [Presentation Rehearsals](#prac-11---presentation-rehearsals)
 
 ## Week 13 - Web careers in the modern IT industry
 
