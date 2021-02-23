@@ -169,7 +169,7 @@ For more details on publishing to SiteGround, see their [tutorials](https://www.
 
 If you have your own laptop, now might be a good time to start getting the following installed and setup:
 
-- [PHPStorm](https://www.jetbrains.com/phpstorm/) (with account from [https://www.jetbrains.com/shop/eform/students](https://www.jetbrains.com/shop/eform/students)) or [Atom IDE](http://atom.io) or whatever you prefer.
+- [PHPStorm](https://www.jetbrains.com/phpstorm/) (with [JetBrains account](https://www.jetbrains.com/shop/eform/students)) or [VS Code](https://code.visualstudio.com/) or [Atom IDE](http://atom.io) or whatever you prefer.
 - [Vagrant](http://vagrantup.com) - See Resources for details
 - Slack, Trello and their mobile apps
 
@@ -179,7 +179,7 @@ If you did _not_ finish prac 1 (including uploading), then you should note that 
 
 >**Task:** make a start on assignment 1 using the [Joomla CMS](http://joomla.org). Again, it can be very simple at this stage. Your new site should look different than a default Joomla install and look like a site for your startup, so customise/change the template and its properties and make sure you have pages/text/images appropriate for your startup.
 
-For today, you can use the 1-click Joomla installer through SiteGround and work directly on the live site online, but you need to start working towards having a local development environment and having your sites installed there.
+For now (this prac and assignment 1), you may work directly on the live site online (e.g. use the 1-click Joomla installer through a hosting provider), but later you will need to have a local development environment with your sites installed there.
 
 ## Prac 3 - WordPress CMS & Group Interviews
 
@@ -191,11 +191,12 @@ You can re-use everything from the site you made last week in Joomla, so this ta
 **External students:** do this via public Slack messages in #externalcp3402  
 **Internal students:** meet with everyone else in the class (round robin style) and conduct a **one minute** interview, taking notes.  
 Think about questions that could help you probe for attributes of good group members... working style, availablility, diligence, shared expectations...  
-You need to take notes and record your findings and experience in your learning journal.
+You need to take notes and record your findings and experience in your learning journal.  
+Note: this experience should provide you with excellent material for recording employment-focused insights for your journal. Make the most of it.
 
 ## Prac 4 - Local Development & Deployment
 
->**Task:** get a local development environment setup and be able to deploy your local sites to "production". Note that you don't have to have this totally figured out today; it will take time to experiment with different options and adjust your system as you learn and try new things. You need to be able to demonstrate a dynamic site with a database (either a CMS or code+DB) running on your localhost.
+>**Task:** get a local development environment setup and be able to deploy your local sites to "production". Note that you don't have to have this totally figured out today; it will take time to experiment with different options and adjust your system as you learn and try new things. For this prac, you need to be able to demonstrate a dynamic site with a database (either a CMS or code+DB) running on your localhost.
 
 If you're working on a JCU computer, your options are more limited, but you can use [this custom version of WPDistillery vagrant](http://github.com/lindsaymarkward/WPDistillery) (or even [USB WebServer](http://usbwebserver.net/webserver)) to run a local environment. You will need to export your work to take with you when you leave.
 
@@ -206,22 +207,22 @@ If you have already got a local development + deployment workflow going, then co
 >**Task:** using either your first assignment or another WordPress site, create a child theme with at least 6 visible customisations.
 
 If you're using Varying Vagrant Vagrants (VVV) and the topdown dashboard, you can use it to start your new child theme.  
-Otherwise, [follow the developer docs](https://developer.wordpress.org/themes/advanced-topics/child-themes) to create a folder inside themes with the recommended naming convention, copy or create a new style.css file (and remember to refer to the parent theme in the comment, e.g. if the parent theme were "twentysixteen", `Template: twentysixteen`), and create functions.php to enqueue the style file(s), as explained in class (see notes).
+Otherwise, [follow the developer docs](https://developer.wordpress.org/themes/advanced-topics/child-themes) to create a folder inside themes with the recommended naming convention, copy or create a new `style.css` file (and remember to refer to the parent theme in the comment, e.g. if the parent theme were "twentysixteen", `Template: twentysixteen`), and create `functions.php` to enqueue the style file(s), as explained in class (see notes).
 
-Use your browser's **inspector** to make live changes, then copy these to your CSS file.
+You might like to use your browser's **inspector** to make live changes, then copy these to your CSS file.
 
 ## Prac 6 - Group Setup
 
 >**Task:** complete setting up all of the teamwork tools, make at least one GitHub commit (see a message in your integrated/linked Slack group), and complete your group agreement in your project board.
 
-Please meet with your team to talk about your assignment 2 project plan. Start getting organised:
+Please meet with your team to talk about your project plan. Start getting organised:
 
 - **COMMUNICATION** - (everyone) You will have been added to a private group on **Slack** (check this now)
 - **VERSION CONTROL** - (everyone) Login to **GitHub**, then create or join your group's GitHub repo _**using the GitHub Classroom link provided in the assignment details.**_
-    If you are first to create the GitHub repo, then when asked for your repo name, it should be the same as your Slack group name so that it's easy to find (e.g. cp3402-2018-team01).
+    If you are first to create the GitHub repo, then when asked for your repo name, it should be the same as your Slack group name so that it's easy to find (e.g. cp3402-2021-team01).
 - **PROJECT PLANNING** - (one person) _copy_ the [Trello template board](https://trello.com/b/07nYDApo/web-project-dev-template), **make sure it is _public_** and add all of the other team members.  
-    You do not need to use your Trello board in the way that this template is set out - it's just an example. How you do things is up to you, but the **group agreement** needs to stay on your board. Everything else is your choice.
-_Option: If you would prefer to use [GitHub Projects](https://help.github.com/articles/about-project-boards/) instead of Trello, that is fine._ GitHub Projects is more suitable if you want to focus on tasks more in terms of code and issues.  
+    You do not need to use your Trello board in the way that this template is set out - it's just an example. How you do things is up to you, but the **group agreement** needs to stay on your board. Everything else is your choice.  
+    _Option: If you would prefer to use [GitHub Projects](https://help.github.com/articles/about-project-boards/) instead of Trello, that is fine._ GitHub Projects is more suitable if you want to focus your tasks more in terms of code and "issues".  
 - **INTEGRATION** - (one person) Integrate both your GitHub repo and Trello board with your Slack group.  
     [More details (including screenshots) for integrating GitHub and Trello with your Slack channel are here.](https://github.com/CP1406/ProjectManagement/wiki)  
     When you add an integration (GitHub, Trello Alerts), Slack might warn you that we've reached the integration limit. This is not a problem because we're just adding more instances of existing integrations. Ignore the warning (but do not add an integration for a new app).
@@ -229,16 +230,14 @@ _Option: If you would prefer to use [GitHub Projects](https://help.github.com/ar
     `/github subscribe https://github.com/repo`
 - **GROUP AGREEMENT** - (everyone) Work together to complete the **Group Agreement & Contacts** section of the Trello board.  
     This is how you decide on your shared team expectations, and is an important step. Don't skip through it, but think about it carefully. E.g. for the "skills assessment", don't just write "WordPress", but think about and describe what skills (technical and "soft") you want to contribute to the project.
-- (everyone) Start doing some project planning, including assigning team members to tasks on your Trello board. One example of a suitable task for each member to do this week would be to investigate and test different hosting platforms.
+- **START** - (everyone) Start doing some project planning, including assigning team members to tasks on your Trello board. One example of a suitable task for each member to do this week would be to investigate and test different hosting platforms.
 
 ## Pracs 7-10 - Group Project Work
 
-Part of the marks for each of the remaining practicals are for effective participation in your stand-up + work done on your project.  
-Work can usually be demonstrated by way of GitHub commits; we should be able to see a history of completed work in your project board.  
+In these later practicals, you will work in your project teams to develop the project. Part of the marks for each of the remaining practicals are for effective participation in your stand-up + work done on your project.  
+Work can usually be demonstrated by way of GitHub commits (for code, not content); and we should be able to see a history of completed work in your project board. Keep your project management up-to-date.  
 
-**Note:** some remaining pracs have additional requirements for individual work in addition to the group work component. To make sure you don't miss out on marks, make sure you check the calendar in this document at the beginning of each prac to see what is required.
-
-In these later practicals, you will work in your project teams to develop the project assignment.
+**Note:** some remaining pracs have requirements for individual work in addition to the group work component. To make sure you don't miss out on marks, make sure you check the calendar in this document at the beginning of each prac to see what is required.
 
 Think of each week as a _sprint_.  
 Each of these practicals will start with a **stand-up meeting** for your group.  
@@ -246,7 +245,7 @@ Each of these practicals will start with a **stand-up meeting** for your group.
 
 Make sure you actually **stand** for your meeting! THIS is what many industry teams do every single day, so these meetings are preparing you for the industry.  
 
-These meetings are **NOT** for you to present _to_ your tutor – it is for you to discuss your work with your group. The tutor will just witness the meetings (and possibly add prompts if needed).
+These meetings are **NOT** for you to present _to_ your tutor – they are for you to discuss your work with your group. The tutor will just witness the meetings (and ask questions or add prompts if needed).
 
 Here’s how each stand-up should go. Each person tells the rest of their team:
 
@@ -256,23 +255,23 @@ Here’s how each stand-up should go. Each person tells the rest of their team:
 
 Be honest about your progress, and help each other. Discuss who is doing what, and then use your project board to assign tasks (use the "members" feature).
 
-After your short (no more than 5 minutes) meeting, get to work, developing your project site, including working out and using your development and deployment workflow.
+After your short (no more than 5 minutes) meeting, get to work developing your project site, including working out and using your development and deployment workflow.
 
-Make sure you continue to research modern development workflows and adjust your team's workflow as you learn and based on your experiences. You should be working with multiple _local_ development environments (one per member), a _staging_ environment, and a _production_ environment.
+Make sure you continue to research modern development workflows and adjust your team's workflow as you learn and try things out. You should be working with multiple _local_ development environments (one per member), a _staging_ environment, and a _production_ environment.
 
-Use **GitHub** to keep track of changes to code. You should probably set your repo to track your `wp-content` folder. Use a .gitignore and/or remove files that you don't need to track (like other themes).
+Use **GitHub** to keep track of changes to code. You should probably set your repo to track your `wp-content` folder, NOT everything inside core WordPress files. Use a .gitignore and/or remove files that you don't need to track (like other themes).
 
 ## Prac 7 - PHP
 
 >**Task:** write and publish PHP code to demonstrate your understanding of the features/skills below. The content of the page/site is up to you but it must be original and cannot come from some PHP tutorial.
 
-If like, you can fork [The Advice Shop site](https://github.com/lindsaymarkward/theadviceshop), get it running, and then update it by making a proper login system and other nice enhancements.
+If you like, you can fork [The Advice Shop site](https://github.com/lindsaymarkward/theadviceshop), get it running, and then update it by making a proper login system and other nice enhancements.
 
 **You must demonstrate (at least):**
 
 - **Echo** - echoing different kinds of HTML
-- **Conditionals** - if/else statements
-- **Looping** - for, while, foreach (use an array)
+- **Decisions** - if/else statements
+- **Repetition** - for, while, foreach (use an array)
 - **Functions** - with parameters
 - **Include** - make two (2) pages that include a common header and/or footer using include
 
