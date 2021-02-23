@@ -1,24 +1,17 @@
 # CP3402 Calendar (13 weeks)
 
-*Updated for COVID-19 interruption; pause week and 12-week study period*
-
-
 **Weeks:** | [1](#week-1---subject-intro--web-design-basics) | [2](#week-2---overview-of-cmss) | [3](#week-3---wordpress-installation-settings-content-navigation-using-themes-and-plugins) | [4](#week-4---development-and-deployment-workflows) | [5](#week-5---wordpress-developing-child-themes) | [6](#week-6---projectclient-introduction-group-project-management) | [7](#week-7---php-programming) | [8](#week-8---wordpress-developing-custom-themes) | [9](#week-9---css-pre-processing-with-sass) | [10](#week-10---ux-user-experience-design) | [11](#week-11---securing-wordpress) | [12](#week-12---presentation-skills) | [13](#week-13---web-careers-in-the-modern-it-industry) | [Practicals](#practicals) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
-**Note:** This calendar is for both Internal and External students, with the only difference being that internal students have their prac in the week following the related lecture (necessary due to timetable restrictions) whereas external students complete the prac in the same week.
-
-> For example, internal students should complete prac 1 in week 2 whilst external students should complete prac 1 in week 1.
-
-*But due to the pause week, these come into alignment from week/prac 6.*
 
 The weekly schedule is planned so that you (in order):
 
-1. **Lecture** - Attend the lecture (or watch if you're an external student)
-2. **Learning** - Watch the learning videos or do other explicit learning and record your learning in your learning journal
+1. **Lecture** - Watch the lecture
+2. **Independent Learning** - Watch the learning videos or do other explicit learning and record your learning in your learning journal
 3. **Practical** - Complete the practical task/s
+4. **Help Session** - attend the online session for extra demos, tips, challenges and ask questions.
 
-> For example, the learning videos/courses listed for Week 5 should be watched following the Week 5 lecture (live or video).
+> For example, the learning videos/courses listed for Week 5 should be watched following the Week 5 lecture and before you come to the week 5 online help session.
 
 ## Lectures
 PowerPoint lecture notes and video recordings can all be found on [LearnJCU](https://learnjcu.jcu.edu.au).
@@ -26,11 +19,12 @@ PowerPoint lecture notes and video recordings can all be found on [LearnJCU](htt
 ## Practical Submissions
 Each week, you will receive a mark for participating in these practical sessions effectively and achieving the goals (tasks) set for you.
 
-Ensure that you upload your practical work and complete your journal entry before the end of the week.
+Ensure that you upload your practical work and complete your journal entry properly before the end of the week.
 
 ### Learning Journal Contents:
 
-One good way to complete your learning journal is with a PebblePad ePortfolio (NOT Journal Entry), with a new tab for each week.  
+You can choose how you want to write and store your journal - perhaps a GitHub repo or wiki with markdown files or a public OneNote Notebook - as long as you can share a link to the page/entry for each week.
+
 For each week, complete an entry that includes at least the following sections:
 
 - Week
