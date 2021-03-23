@@ -1,33 +1,57 @@
 
 ## Learning Resources
 
-At [https://www.linkedin.com/learning/](https://www.linkedin.com/learning/), you will find most of the WordPress learning resources you will need in the subject, and more. Make sure that you schedule your time each week to watch and practise.
+At [https://www.linkedin.com/learning/](https://www.linkedin.com/learning/), you will find most of the WordPress learning resources you will need in the subject, and more. Make sure that you schedule your time each week to watch and practise. [JCU details about accessing via SSO can be found here](https://www.jcu.edu.au/library/learn/linkedinlearning)
+
+Check dates and versions on any of these resources to judge whether they are suitable for you.  
+Not everything that is 'old' is useless.  
+Not everything will be right for your OS or experience or... you need to make considered judgements by learning and trying a range of options.
+
+## Hosting
+
+Here are some free options for Web hosting suitable for your CMS sites.
+
+* [AWS - Amazon Web Services](https://aws.amazon.com/) - you can also [get an AWS Educate account](https://aws.amazon.com/education/awseducate) (and [some tips about using the free tier](http://www.hackpundit.com/aws-free-tier-usage-facts/))
+* [Digital Ocean - free via this GitHub Education Pack](https://education.github.com/pack)
+* [Microsoft Azure](https://azure.microsoft.com/en-us/free/students/) - with $100 credit for students
+* [Google Cloud Platform](https://cloud.google.com/free)  
+    Google have provided student coupons worth $50: Student Coupon Retrieval Link available by request / Slack.  
+    You will be asked for a name and email address, which needs to match the @my.jcu.edu.au domain. A confirmation email will be sent to you with a coupon code.
+* [SiteGround](https://www.siteground.com/studentsprogram) (sign up for a free account with your JCU email, but if you have used their free offer before, you can not use it again without paying).  
+    Features one-click WordPress and Joomla installations.  
+    See: [how to set up SSH](https://www.siteground.com/tutorials/ssh)
 
 ## Vagrant
 
 [Vagrant](http://vagrantup.com) is a fabulous tool for configuring and running Virtual Environments on your local computer. To use it, you will need [VirtualBox](https://www.virtualbox.org/).
 
-Here are some things to get started with (install):
+Here are some things to get you started with Vagrant:  
 
-* First, [here's a good overview of Vagrant, VVV and VV](https://webdevstudios.com/2015/01/14/getting-started-vagrant-vvv-local-development/)
+* [Here's a good blog post that introduces Vagrant, VVV and VV](https://webdevstudios.com/2015/01/14/getting-started-vagrant-vvv-local-development/) but it's from 2015 so may be a bit out of date regarding specifics.
 * 3 popular Vagrant configurations for Wordpress are:
   * WPDistillery: [https://wpdistillery.org/](https://wpdistillery.org/) (uses ScotchBox)
-  * Lindsay's version of WPDistillery customised to use <http://localhost:8080> for use in JCU's Mac labs: [https://github.com/lindsaymarkward/WPDistillery](https://github.com/lindsaymarkward/WPDistillery)
+  * Lindsay's version of WPDistillery customised to use <http://192.168.33.10:8080> for use in JCU's Mac labs: [https://github.com/lindsaymarkward/WPDistillery](https://github.com/lindsaymarkward/WPDistillery)
   * VCCW: [http://vccw.cc/](http://vccw.cc/)
-  * VVV: [https://github.com/Varying-Vagrant-Vagrants/VVV](https://github.com/Varying-Vagrant-Vagrants/VVV) and VV Site Wizard: [https://github.com/bradp/vv](https://github.com/bradp/vv), Add-on Dashboard for VVV: [https://github.com/topdown/VVV-Dashboard](https://github.com/topdown/VVV-Dashboard)
-* Here's Lindsay's [Vagrant project for running WordPress on AWS](https://github.com/lindsaymarkward/awswordpress) (see the README for more details)
-* **WordMove**: a handy tool for copying (deploying) from your Vagrant localhost environment to another (staging/production) site: [https://github.com/welaika/wordmove](https://github.com/welaika/wordmove)  
-    You install this IN Vagrant - after `vagrant ssh`  
+  * VVV: [https://github.com/Varying-Vagrant-Vagrants/VVV](https://github.com/Varying-Vagrant-Vagrants/VVV). VVV is popular (lots of stars on GitHub) but is kind of overkill for CP3402. It sets up multiple sites and is "ideal for developing themes and plugins as well as for contributing to WordPress core".
+* Here's Lindsay's [Vagrant project for running WordPress on AWS](https://github.com/lindsaymarkward/awswordpress). This is not for local environments, but deploying on AWS. Everything you can do with this you can do directly on AWS (Console) but this uses Vagrant to automate things. See the README for more details including setting up AWS, passwordless SSH and Wordmove.
+* [https://github.com/welaika/wordmove](https://github.com/welaika/wordmove) - a handy command-line tool for copying (deploying) from your Vagrant localhost environment to other (staging/production) sites:  
+    You install this IN your local environment - after `vagrant ssh`  
 
     **Note:** if you are using VVV with ruby 2.4, you need to run `rvm group add rvm "$USER"` then log out and back in again _before_ installing wordmove.  
     If you get an error something like `"sql_adapter.rb:44:in gsub!': invalid byte sequence in US-ASCII"`, edit your `.profile` file as described in the [Wordmove wiki](https://github.com/welaika/wordmove/wiki/invalid-byte-sequence-in-UTF-8-while-pushing---pulling-db)</div>
 
-* Mac GUI for managing Vagrant boxes: [http://vagrantmanager.com](http://vagrantmanager.com)
-* And a popular Vagrant box for a more generic Web server (LAMP stack; no CMS installed): [https://github.com/scotch-io/scotch-box](https://github.com/scotch-io/scotch-box)
+* [vagrantmanager.com](http://vagrantmanager.com) - Mac GUI for managing Vagrant boxes
+* [ScotchBox](https://github.com/scotch-io/scotch-box) - A popular (but somewhat out-of-date) Vagrant box for a more generic Web server (LAMP stack; no CMS installed)
 
 ## Docker
 
-Coming soon...
+[Docker](https://www.docker.com/) is different from Vagrant in that it does not create a full virtual machine/environment, but uses **containers** to provide parts of a development or production environment, and uses the base OS to provide the rest. You can find docker containers for wordpress, nginx, mysql, phpmyadmin, etc. You can use docker to create the same containers for both local and remote environments... which is one of the main advantages.
+
+[Docker-Compose](https://docs.docker.com/compose) is how you want to run multiple containers at once in a single system (don't do it manually).
+
+[Quickstart: Compose and WordPress](https://docs.docker.com/compose/wordpress) - When you have docker and docker-compose installed, use the instructions (and `docker-compose.yml` file) here to run Wordpress, which should then be available at <http://localhost:8000>
+
+[Here's a docker blog post about running WordPress on AWS](https://www.docker.com/blog/deploying-wordpress-to-the-cloud/)
 
 ## Development and Deployment Workflows
 
@@ -40,17 +64,3 @@ Here are some useful articles about WordPress development-deployment workflows:
 
 * [(Mac only) Sequel Pro](https://www.sequelpro.com/)
 * [(Windows and Mac) MySql Workbench](https://dev.mysql.com/downloads/workbench)
-
-## Hosting
-
-Here are some free options for Web hosting suitable for your CMS sites.
-
-* [AWS - Amazon Web Services](https://aws.amazon.com/) - you can also [get an AWS Educate account](https://aws.amazon.com/education/awseducate) (and [some tips about using the free tier](http://www.hackpundit.com/aws-free-tier-usage-facts/))
-* [Digital Ocean - free via this GitHub Education Pack](https://education.github.com/pack)
-* [Microsoft Azure](https://azure.microsoft.com/en-us/free/students/) - with $100 credit for students
-* [Google Cloud Platform](https://cloud.google.com/free)  
-    Google have provided student coupons worth $50: Student Coupon Retrieval Link coming soon...
-    You will be asked for a name and email address, which needs to match the @my.jcu.edu.au domain. A confirmation email will be sent to you with a coupon code.
-* [SiteGround](https://www.siteground.com/studentsprogram) (sign up for a free account with your JCU email, but if you have used their free offer before, you can not use it again without paying).  
-    Features one-click WordPress and Joomla installations.  
-    See: [how to set up SSH](https://www.siteground.com/tutorials/ssh)
