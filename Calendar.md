@@ -217,11 +217,11 @@ Note: this experience should provide you with excellent material for recording e
 
 ## Prac 4 - Local Development & Deployment
 
->**Task:** get a local development environment setup and be able to deploy your local sites to "production". Note that you don't have to have this totally figured out today; it will take time to experiment with different options and adjust your system as you learn and try new things. For this prac, you need to be able to demonstrate a dynamic site with a database (either a CMS or code+DB) running on your localhost.
+>**Task:** Our eventual goal is to have a good local development environment setup and be able to deploy our local sites to "production". Note that you don't have to have this totally figured out today; it will take time to experiment with different options and adjust your system as you learn and try new things. **Deliverable:** For this prac, you need to be able to demonstrate a dynamic site with a database (either a CMS or code+DB) running on your localhost. You can do this with screenshots that show the site and URL in your browser and a description of what you used to setup your local environment, or a live demo to your tutor.
 
-If you're working on a JCU computer, your options are more limited, but you can use [this custom version of WPDistillery vagrant](http://github.com/lindsaymarkward/WPDistillery) (or even [USB WebServer](http://usbwebserver.net/webserver)) to run a local environment. You will need to export your work to take with you when you leave.
+If you're working on a JCU computer, your options for a local dev environment are more limited, but you can use [this custom version of WPDistillery vagrant](http://github.com/lindsaymarkward/WPDistillery) (or even [USB WebServer](http://usbwebserver.net/webserver)) to run a local environment. You will need to export your work to take with you when you leave.
 
-If you have already got a local development + deployment workflow going, then continue to work on your sites according to the assignment requirements (e.g. have you got plugins/extensions installed?).
+Continue to work on your sites according to the assignment requirements (e.g. have you got plugins/extensions installed?).
 
 ## Prac 5 - WordPress Child Themes
 
