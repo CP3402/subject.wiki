@@ -20,10 +20,12 @@ Here are some free options for Web hosting suitable for your CMS sites.
 * [SiteGround](https://www.siteground.com/studentsprogram) (sign up for a free account with your JCU email, but if you have used their free offer before, you can not use it again without paying).  
     Features one-click WordPress and Joomla installations.  
     See: [how to set up SSH](https://www.siteground.com/tutorials/ssh)
+* [EducationHost - free via this GitHub Education Pack](https://education.github.com/pack) (not fully tested)
 
 ## Vagrant
 
-[Vagrant](http://vagrantup.com) is a fabulous tool for configuring and running Virtual Environments on your local computer. To use it, you will need [VirtualBox](https://www.virtualbox.org/).
+[Vagrant](http://vagrantup.com) is a fabulous tool for configuring and running Virtual Environments on your local computer. To use it, you will need [VirtualBox](https://www.virtualbox.org/).  
+Note: Apple Silicon (M1) does not support VirtualBox as it's a totally different architecture (ARM instead of x86).
 
 Here are some things to get you started with Vagrant:  
 
