@@ -5,12 +5,12 @@
 
 The weekly schedule is planned so that you (in order):
 
-1. **Lecture** - Watch the lecture
+1. **Lecture** - Watch the lecture recordings (on LearnJCU)
 2. **Independent Learning** - Watch the learning videos or do other explicit learning and record your learning in your learning journal
 3. **Practical** - Start working on the related practical task/s (due in/by your session the following week)
-4. **Help Session** - attend the online session for extra demos, tips, challenges and ask questions.
+4. **Help Session** - attend the in-class lecture or online session for extra demos, tips, challenges and to ask questions.
 
-> For example, the learning videos/courses listed for Week 5 (developing child themes) should be watched following the Week 5 lecture and before you come to the week 5 online help session. Once you've learned from those, start work on prac 5, which would be due in week 6.
+> For example, the learning videos/courses listed for Week 5 (developing child themes) should be watched following the Week 5 lecture and before you come to the week 5 session. Once you've learned from those, start work on prac 5, which would be due in week 6.
 
 ## Lectures
 
