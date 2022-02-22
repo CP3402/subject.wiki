@@ -45,6 +45,7 @@ Here are some guidelines:
 - This is a "learning journal" not just a record of all the things you did in the subject. So, if you spent 3 hours fixing an error or designing a site, you don't put that here. But if while fixing the error, you decided to learn more about the issue through training, then that goes in your learning journal.
 - Think of this as a useful resource for yourself. If you find a good learning resource, include the link so that weeks later, you can look back in your journal and find it easily again.
 - The first few sections can be brief, but the last two sections require you to reflect, think and write clearly what your insights were. Use complete sentences and record your insights so that you will understand them when you read them again in a few weeks.
+- Let's be real. Sometimes you don't get any decent insights. Don't make up stuff (lies) to make it look like you've completed the work. Do you think that's what your company will want?
 
 Examples of fairly poor (part marks) insights might be:
 
@@ -58,28 +59,28 @@ Examples of good (higher marks) insight might be:
 
 ## Week 1 - Subject Intro & Web Design Basics
 
-**Starting:** _22/02_  
+**Starting:** _21/02_  
 **Relevance to Assessment:** _Assignments, Practicals_  
 **Learning Resources:** [Introduction to Web Design and Development](https://www.linkedin.com/learning/introduction-to-web-design-and-development/welcome?u=2223545)  
 **Practical:** [Basic Web Design](#prac-1---basic-web-design)
 
 ## Week 2 - Overview of CMSs
 
-**Starting:** _01/03_  
+**Starting:** _28/02_  
 **Relevance to Assessment:** _Assignments, Practicals_  
 **Learning Resources:** [WordPress Essential Training](https://www.linkedin.com/learning/wordpress-5-essential-training/wordpress-an-introduction?u=2223545)  
 **Practical:** [Joomla CMS](#prac-2---joomla-cms)
 
 ## Week 3 - WordPress: installation, settings, content, navigation, using themes and plugins
 
-**Starting:** _08/03_  
+**Starting:** _07/03_  
 **Relevance to Assessment:** _Assignments, Practicals_  
 **Learning Resources:** [WordPress Workflows](https://www.linkedin.com/learning/wordpress-workflows-2015/welcome?u=2223545)  
 **Practical:** [WordPress CMS & Group Interviews](#prac-3---wordpress-cms--group-interviews)
 
 ## Week 4 - Development and deployment workflows
 
-**Starting:** _15/03_  
+**Starting:** _14/03_  
 **Relevance to Assessment:** _Assignments, Practicals, Presentation_  
 **Learning Resources:**
 
@@ -91,7 +92,7 @@ Examples of good (higher marks) insight might be:
 
 ## Week 5 - WordPress: Developing Child Themes
 
-**Starting:** _22/03_  
+**Starting:** _21/03_  
 **Relevance to Assessment:** _Assignments, Practicals_  
 **Learning Resources:**
 
@@ -102,16 +103,14 @@ Examples of good (higher marks) insight might be:
 
 ## Week 6 - Project/client introduction, group project management
 
-**Starting:** _29/03_  
+**Starting:** _28/03_  
 **Relevance to Assessment:** _Assignments, Practicals_  
 **Learning Resources:** [Having daily stand-up meetings](https://www.linkedin.com/learning/agile-at-work-driving-productive-agile-meetings/having-daily-stand-up-meetings-2?u=2223545)  
 **Practical:** [Group Setup](#prac-6---group-setup)
 
-## Lecture Recess (05/04)
-
 ## Week 7 - PHP Programming
 
-**Starting:** _12/04_  
+**Starting:** _04/04_  
 **Relevance to Assessment:** _Assignments, Practicals_  
 **Learning Resources:**
 
@@ -122,7 +121,7 @@ Examples of good (higher marks) insight might be:
 
 ## Week 8 - WordPress: Developing Custom Themes
 
-**Starting:** _19/04_  
+**Starting:** _11/04_  
 **Relevance to Assessment:** _Assignments, Practicals_  
 **Learning Resources:**
 
@@ -131,16 +130,18 @@ Examples of good (higher marks) insight might be:
 
 **Practical:** [Group Project Work](#pracs-7-10---group-project-work)
 
+## Lecture Recess (05/04)
+
 ## Week 9 - CSS pre-processing with Sass
 
-**Starting:** _26/04_  
+**Starting:** _25/04_  
 **Relevance to Assessment:** _Assignments, Practicals_  
 **Learning Resources:** [Sass Essential Training](https://www.linkedin.com/learning/sass-essential-training/understanding-sass?u=2223545)  
 **Practical:** [Sass](#prac-9---sass) & [Group Project Work](#pracs-7-10---group-project-work)
 
 ## Week 10 - UX (User Experience) Design
 
-**Starting:** _03/05_  
+**Starting:** _02/05_  
 **Relevance to Assessment:** _Assignments, Practicals_  
 **Learning Resources:**
 
@@ -151,14 +152,14 @@ Examples of good (higher marks) insight might be:
 
 ## Week 11 - Securing WordPress
 
-**Starting:** _10/05_  
+**Starting:** _09/05_  
 **Relevance to Assessment:** _Assignments, Practicals_  
 **Learning Resources:** [WordPress: Developing Secure Sites](https://www.linkedin.com/learning/wordpress-developing-secure-sites/welcome?u=2223545)  
 **Practical:** [Group Project Work](#pracs-7-10---group-project-work)
 
 ## Week 12 - Presentation Skills
 
-**Starting:** _17/05_  
+**Starting:** _16/05_  
 **Relevance to Assessment:** _Assignments, Practicals_  
 **Learning Resources:** [Learning Graphic Design: Presentations](https://www.linkedin.com/learning/learning-graphic-design-presentations/welcome?u=2223545)  
 **Practical:** [Presentation Rehearsals](#prac-11---presentation-rehearsals)
