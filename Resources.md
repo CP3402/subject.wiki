@@ -21,6 +21,7 @@ Here are some free options for Web hosting suitable for your CMS sites.
     Features one-click WordPress and Joomla installations.  
     See: [how to set up SSH](https://www.siteground.com/tutorials/ssh)
 * [EducationHost - free via this GitHub Education Pack](https://education.github.com/pack) (not fully tested)
+* For static (no PHP, no database) sites, you can use [GitHub Pages](https://pages.github.com/)
 
 ## Vagrant
 
