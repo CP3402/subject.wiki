@@ -174,6 +174,8 @@ Examples of good (higher marks) insight might be:
 
 >**Task:** Your task in the first prac is to make a _very_ simple website for your _startup business_ for assignment 1 and publish it online (submit the URL). The site should have at least 3 pages (or sections for a single-page design) and contain enough content that a reasonable person would understand your startup business; including text and images.
 
+>**Submit:** A link to your site.
+
 Although your assignments are to be done using a CMS, this prac asks you to create a static website.  
 You are welcome to use [Bootstrap](http://getbootstrap.com) or any other non-CMS technology, including templates/examples you find online, BUT you may **NOT** use a site builder like Wix, SquareSpace, Weebly... You need to write the HTML yourself as that's the learning outcome here.
 
@@ -203,11 +205,15 @@ If you did _not_ finish prac 1 (including uploading), then you should note that 
 
 >**Task:** make a start on assignment 1 using the [Joomla CMS](http://joomla.org). Again, it can be very simple at this stage. Your new site should look different than a default Joomla install and look like a site for your startup, so customise/change the template and its properties and make sure you have pages/text/images appropriate for your startup.
 
-For now (this prac and assignment 1), you may work directly on the live site online (e.g. use the 1-click Joomla installer through a hosting provider), but later you will need to have a local development environment with your sites installed there.
+>**Submit:** A link to your Joomla site
+
+For now (this prac and assignment 1), you may work directly on the live site online (e.g., use the 1-click Joomla installer through a hosting provider), but later you will need to have a local development environment with your sites installed there.
 
 ## Prac 3 - WordPress CMS & Group Interviews
 
 >**Task:** create a simple WordPress site for your startup (first assignment), either locally or hosted online; and complete the group-formation task described below.
+
+>**Submit:** A link to your WordPress site (or you can demo this to your tutor), and your notes from the group formation task.
 
 You can re-use everything from the site you made last week in Joomla, so this task is focused more on learning and using WordPress rather than developing content and design for your site.
 
@@ -220,7 +226,9 @@ Note: this experience should provide you with excellent material for recording e
 
 ## Prac 4 - Local Development & Deployment
 
->**Task:** Our eventual goal is to have a good local development environment setup and be able to deploy our local sites to "production". Note that you don't have to have this totally figured out today; it will take time to experiment with different options and adjust your system as you learn and try new things. **Deliverable:** For this prac, you need to be able to demonstrate a dynamic site with a database (either a CMS or code+DB) running on your localhost. You can do this with screenshots that show the site and URL in your browser and a description of what you used to setup your local environment, or a live demo to your tutor.
+>**Task:** Our eventual goal is to have a good local development environment setup and be able to deploy our local sites to "production". Note that you don't have to have this totally figured out today; it will take time to experiment with different options and adjust your system as you learn and try new things. 
+
+>**Submit:** For this prac, you need to be able to demonstrate a dynamic site with a database (either a CMS or code+DB) running on your localhost. You can do this with screenshots that show the site and URL in your browser and a description of what you used to setup your local environment, or a live demo to your tutor.
 
 If you're working on a JCU computer, your options for a local dev environment are more limited, but you can use [this custom version of WPDistillery vagrant](http://github.com/lindsaymarkward/WPDistillery) (or even [USB WebServer](http://usbwebserver.net/webserver)) to run a local environment. You will need to export your work to take with you when you leave.
 
@@ -228,7 +236,9 @@ Continue to work on your sites according to the assignment requirements (e.g. ha
 
 ## Prac 5 - WordPress Child Themes
 
->**Task:** using either your first assignment or another WordPress site, create a child theme with at least 6 visible customisations. To demonstrate this, please upload the code (zip file) of your child theme when you submit.
+>**Task:** using either your first assignment or another WordPress site, create a child theme with at least 6 visible customisations. 
+
+>**Submit:** upload a zip file of the code for your child theme.
 
 If you're using Varying Vagrant Vagrants (VVV) and the topdown dashboard, you can use it to start your new child theme.  
 Otherwise, [follow the developer docs](https://developer.wordpress.org/themes/advanced-topics/child-themes) to create a folder inside themes with the recommended naming convention, copy or create a new `style.css` file (and remember to refer to the parent theme in the comment, e.g. if the parent theme were "twentysixteen", `Template: twentysixteen`), and create `functions.php` to enqueue the style file(s), as explained in class (see notes).
@@ -237,7 +247,9 @@ You might like to use your browser's **inspector** to make live changes, then co
 
 ## Prac 6 - Group Setup
 
->**Task:** complete setting up all of the teamwork tools, make at least one GitHub commit (see a message in your integrated/linked Slack group), and complete your group agreement in your project board. Each student provide links to your teamwork tools: Slack channel, GitHub repo and Trello board or GitHub project - containing something you have contributed to the planning for your project or initial group setup.
+>**Task:** Complete setting up all of the teamwork tools, make at least one GitHub commit (see a message in your integrated/linked Slack group), and complete your group agreement in your project board. 
+
+>**Submit:** Each student provide links to your teamwork tools: Slack channel, GitHub repo and Trello board or GitHub project - containing something you have contributed to the planning for your project or initial group setup.
 
 Please meet with your team to talk about your project plan. Start getting organised:
 
@@ -287,7 +299,9 @@ Use **GitHub** to keep track of changes to code. You should probably set your re
 
 ## Prac 7 - PHP
 
->**Task:** write and publish PHP code to demonstrate your understanding of the features/skills below. The content of the page/site is up to you but it must be original and cannot come from some PHP tutorial.
+>**Task:** write and run PHP code to demonstrate your understanding of the features/skills below. The content of the page/site is up to you but it must be original and cannot come from some PHP tutorial. 
+
+>**Submit:** Upload your PHP file/s.
 
 If you like, you can fork [The Advice Shop site](https://github.com/lindsaymarkward/theadviceshop), get it running, and then update it by making a proper login system and other nice enhancements.
 
@@ -305,6 +319,8 @@ If you like, you can fork [The Advice Shop site](https://github.com/lindsaymarkw
 
 >**Task:** demonstrate your ability to use Sass and a suitable workflow (preferably automated) for creating CSS in a simple new website (not WordPress). Again, the content of the page/site is up to you but it must be original and cannot come from some Sass tutorial.
 
+>**Submit:** Your Sass file(s) and any supporting files
+
 **You must demonstrate (at least):**
 
 - variables
@@ -312,7 +328,7 @@ If you like, you can fork [The Advice Shop site](https://github.com/lindsaymarkw
 - mixins
 - extend/inheritance
 
-**Note:** To use Sass on the JCU Lab Macs:
+**Note:** To use Sass on the JCU Lab Macs: (outdated)
 
 - As the installation instructions say, you can install Sass by downloading the package for your operating system [from GitHub](https://github.com/sass/dart-sass/releases/latest) and [adding it to your `PATH`](https://katiek2.github.io/path-doc/).
 - Test it using, as an example, `sass input.scss output.css`  
@@ -326,6 +342,8 @@ If you like, you can fork [The Advice Shop site](https://github.com/lindsaymarkw
 ## Prac 11 - Presentation Rehearsals
 
 >**Task:** stand-up meeting + group rehearsal of presentation
+
+>**Submit:** Either a live rehearsal (nothing to submit on LearnJCU) or a video of your rehearsal.
 
 The week before your presentation, you should do a "tech check" (make sure your laptop works on the equipment and test what you want to display so it's easy for everyone to see) and run through a practice of your presentation. Don't worry if your presentation is not "finished" at this stage. You can start rehearsing with an unfinished plan or slide deck, and you will more readily see where your gaps are. The more you rehearse, the better you'll be.
 
