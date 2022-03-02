@@ -319,7 +319,7 @@ If you like, you can fork [The Advice Shop site](https://github.com/lindsaymarkw
 
 >**Task:** demonstrate your ability to use Sass and a suitable workflow (preferably automated) for creating CSS in a simple new website (not WordPress). Again, the content of the page/site is up to you but it must be original and cannot come from some Sass tutorial.
 
->**Submit:** Your Sass file(s) and any supporting files
+>**Submit:** Upload all the files needed as part of your Sass+site including any required for your workflow (e.g., your scss file, html file/s, any setup files for something like Gulp/Grunt, etc.).
 
 **You must demonstrate (at least):**
 
