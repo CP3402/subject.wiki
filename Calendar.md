@@ -189,6 +189,8 @@ To get you started, we have arranged a **ONE TIME ONLY** deal with SiteGround. Y
 _Publish_ your simple site in a folder called _startup_  
 For more details on publishing to SiteGround, see their [tutorials](https://www.siteground.com/tutorials/).
 
+If you do not have any other preference, we suggest customising a [Bootstrap example](https://getbootstrap.com/docs/5.1/examples) and publishing to [GitHub Pages](https://pages.github.com) will be the easiest and give you some good experience with those useful technologies.
+
 If you have your own laptop, now might be a good time to start getting the following installed and setup:
 
 - [PHPStorm](https://www.jetbrains.com/phpstorm/) (with [JetBrains account](https://www.jetbrains.com/shop/eform/students)) or [VS Code](https://code.visualstudio.com/) or [Atom IDE](http://atom.io) or whatever you prefer.
