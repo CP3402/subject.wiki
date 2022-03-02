@@ -237,7 +237,7 @@ You might like to use your browser's **inspector** to make live changes, then co
 
 ## Prac 6 - Group Setup
 
->**Task:** complete setting up all of the teamwork tools, make at least one GitHub commit (see a message in your integrated/linked Slack group), and complete your group agreement in your project board.
+>**Task:** complete setting up all of the teamwork tools, make at least one GitHub commit (see a message in your integrated/linked Slack group), and complete your group agreement in your project board. Each student provide links to your teamwork tools: Slack channel, GitHub repo and Trello board or GitHub project - containing something you have contributed to the planning for your project or initial group setup.
 
 Please meet with your team to talk about your project plan. Start getting organised:
 
