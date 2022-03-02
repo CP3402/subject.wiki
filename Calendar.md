@@ -228,7 +228,7 @@ Continue to work on your sites according to the assignment requirements (e.g. ha
 
 ## Prac 5 - WordPress Child Themes
 
->**Task:** using either your first assignment or another WordPress site, create a child theme with at least 6 visible customisations.
+>**Task:** using either your first assignment or another WordPress site, create a child theme with at least 6 visible customisations. To demonstrate this, please upload the code (zip file) of your child theme when you submit.
 
 If you're using Varying Vagrant Vagrants (VVV) and the topdown dashboard, you can use it to start your new child theme.  
 Otherwise, [follow the developer docs](https://developer.wordpress.org/themes/advanced-topics/child-themes) to create a folder inside themes with the recommended naming convention, copy or create a new `style.css` file (and remember to refer to the parent theme in the comment, e.g. if the parent theme were "twentysixteen", `Template: twentysixteen`), and create `functions.php` to enqueue the style file(s), as explained in class (see notes).
