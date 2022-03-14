@@ -217,11 +217,15 @@ For now (this prac and assignment 1), you may work directly on the live site onl
 
 You can re-use everything from the site you made last week in Joomla, so this task is focused more on learning and using WordPress rather than developing content and design for your site.
 
-**Group formation:** Soon, you will start work on your major group project, and so we need to form your groups. You are free to choose your own groups (of 4-5 people), but this week we will complete a "job interview style" exercise to try and enhance our chances of choosing well.  
+**Group formation:** Soon (not yet), you will start work on your major group project, and so we need to form your groups. You are free to choose your own groups, but this week we will complete a "job interview style" exercise to try and enhance our chances of choosing well.  
+Group size = 4 people (we will accept groups of 3 or 5 only where necessary due to class size)
+ 
 **External students:** do this via public Slack messages in #externalcp3402  
+
 **Internal students:** meet with everyone else in the class (round robin style) and conduct a **one minute** interview, taking notes.  
-Think about questions that could help you probe for attributes of good group members... working style, availablility, diligence, shared expectations...  
-You need to take notes and record your findings and experience in your learning journal.  
+Think about questions that could help you probe for attributes of good group members... working style, availability, diligence, shared expectations...  
+
+You need to **take notes and record your findings and experience in your learning journal**.  
 Note: this experience should provide you with excellent material for recording employment-focused insights for your journal. Make the most of it.
 
 ## Prac 4 - Local Development & Deployment
