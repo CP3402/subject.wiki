@@ -213,7 +213,7 @@ For now (this prac and assignment 1), you may work directly on the live site onl
 
 >**Task:** create a simple WordPress site for your startup (first assignment), either locally or hosted online; and complete the group-formation task described below.
 
->**Submit:** A link to your WordPress site (or you can demo this to your tutor), and your notes from the group formation task.
+>**Submit:** A link to your WordPress site (or you can demo this to your tutor), and (as always) a link to your learning journal (which will contain your notes from the group formation task).
 
 You can re-use everything from the site you made last week in Joomla, so this task is focused more on learning and using WordPress rather than developing content and design for your site.
 
