@@ -32,7 +32,7 @@ Here are some things to get you started with Vagrant:
 
 * [Here's a good blog post that introduces Vagrant, VVV and VV](https://webdevstudios.com/2015/01/14/getting-started-vagrant-vvv-local-development/) but it's from 2015 so may be a bit out of date regarding specifics.
 * 3 popular Vagrant configurations for Wordpress are:
-  * WPDistillery: [https://wpdistillery.org/](https://wpdistillery.org/) (uses ScotchBox)
+  * [WPDistillery](https://github.com/flurinduerst/WPDistillery) uses ScotchBox with WordPress installed (also getting old)
   * Lindsay's version of WPDistillery customised to use <http://192.168.33.10:8080> for use in JCU's Mac labs: [https://github.com/lindsaymarkward/WPDistillery](https://github.com/lindsaymarkward/WPDistillery)
   * VCCW: [http://vccw.cc/](http://vccw.cc/)
   * VVV: [https://github.com/Varying-Vagrant-Vagrants/VVV](https://github.com/Varying-Vagrant-Vagrants/VVV). VVV is popular (lots of stars on GitHub) but is kind of overkill for CP3402. It sets up multiple sites and is "ideal for developing themes and plugins as well as for contributing to WordPress core".
