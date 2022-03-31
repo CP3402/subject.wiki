@@ -259,7 +259,7 @@ Please meet with your team to talk about your project plan. Start getting organi
 
 - **COMMUNICATION** - (everyone) You will have been added to a private group on **Slack** (check this now)
 - **VERSION CONTROL** - (everyone) Login to **GitHub**, then create or join your group's GitHub repo _**using the GitHub Classroom link provided in the assignment details.**_
-    If you are first to create the GitHub repo, then when asked for your repo name, it should be the same as your Slack group name so that it's easy to find (e.g. cp3402-2021-team01).
+    If you are first to create the GitHub repo, then when asked for your repo name, it should be the same as your Slack group team name/number so that it's easy to find (e.g., team34).
 - **PROJECT PLANNING** - (one person) _copy_ the [Trello template board](https://trello.com/b/07nYDApo/web-project-dev-template), **make sure it is _public_** and add all of the other team members.  
     You do not need to use your Trello board in the way that this template is set out - it's just an example. How you do things is up to you, but the **group agreement** needs to stay on your board. Everything else is your choice.  
     _Option: If you would prefer to use [GitHub Projects](https://help.github.com/articles/about-project-boards/) instead of Trello, that is fine._ GitHub Projects is more suitable if you want to focus your tasks more in terms of code and "issues".  
