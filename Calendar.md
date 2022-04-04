@@ -43,6 +43,7 @@ The goals of your journal are:
 Here are some guidelines:  
 
 - This is a "learning journal" not just a record of all the things you did in the subject. So, if you spent 3 hours fixing an error or designing a site, you don't put that here. But if while fixing the error, you decided to learn more about the issue through training, then that goes in your learning journal.
+- The "Learning Activities" section is not a general catch-all for things you did, it is only for recording explicit learning activities. Things like doing the prac, solving a problem, making a site... are NOT to go here. Watching a learning course, doing a tutorial, getting expert advice, going to/watching a seminar... are all activities with the explicit purpose of learning; these go here.
 - Think of this as a useful resource for yourself. If you find a good learning resource, include the link so that weeks later, you can look back in your journal and find it easily again.
 - The first few sections can be brief, but the last two sections require you to reflect, think and write clearly what your insights were. Use complete sentences and record your insights so that you will understand them when you read them again in a few weeks.
 - Let's be real. Sometimes you don't get any decent insights. Don't make up stuff (lies) to make it look like you've completed the work. Do you think that's what your company will want?
@@ -62,21 +63,21 @@ Examples of good (higher marks) insight might be:
 **Starting:** _21/02_  
 **Relevance to Assessment:** _Assignments, Practicals_  
 **Learning Resources:** [Introduction to Web Design and Development](https://www.linkedin.com/learning/introduction-to-web-design-and-development/welcome?u=2223545)  
-**Practical:** [Basic Web Design](#prac-1---basic-web-design)
+**Practical:** No prac in week 1 
 
 ## Week 2 - Overview of CMSs
 
 **Starting:** _28/02_  
 **Relevance to Assessment:** _Assignments, Practicals_  
 **Learning Resources:** [WordPress Essential Training](https://www.linkedin.com/learning/wordpress-5-essential-training/wordpress-an-introduction?u=2223545)  
-**Practical:** [Joomla CMS](#prac-2---joomla-cms)
+**Practical:** [Basic Web Design](#prac-1---basic-web-design)
 
 ## Week 3 - WordPress: installation, settings, content, navigation, using themes and plugins
 
 **Starting:** _07/03_  
 **Relevance to Assessment:** _Assignments, Practicals_  
 **Learning Resources:** [WordPress Workflows](https://www.linkedin.com/learning/wordpress-workflows-2015/welcome?u=2223545)  
-**Practical:** [WordPress CMS & Group Interviews](#prac-3---wordpress-cms--group-interviews)
+**Practical:** [Joomla CMS](#prac-2---joomla-cms)
 
 ## Week 4 - Development and deployment workflows
 
@@ -88,7 +89,7 @@ Examples of good (higher marks) insight might be:
 - [Version Control for Everyone](https://www.linkedin.com/learning/version-control-for-everyone-2/version-control-it-s-not-just-for-programmers?u=2223545)
 - [Migrating WordPress with WP Migrate DB and DB pro](https://www.linkedin.com/learning/migrating-wordpress-with-wp-migrate-db-and-db-pro/welcome?u=2223545)
 
-**Practical:** [Local Development & Deployment](#prac-4---local-development--deployment)
+**Practical:** [WordPress CMS & Group Interviews](#prac-3---wordpress-cms--group-interviews)
 
 ## Week 5 - WordPress: Developing Child Themes
 
@@ -99,14 +100,14 @@ Examples of good (higher marks) insight might be:
 - [WordPress: Building Child Themes](https://www.linkedin.com/learning/wordpress-building-child-themes-3/level-up-to-wordpress-developer?u=2223545)
 - [Design Responsive WordPress Themes in the Browser](https://www.linkedin.com/learning/learning-responsive-web-design-in-the-browser/design-responsive-wordpress-themes-in-the-browser?u=2223545)
 
-**Practical:** [WordPress Child Themes](#prac-5---wordpress-child-themes)
+**Practical:** [Local Development & Deployment](#prac-4---local-development--deployment)
 
 ## Week 6 - Project/client introduction, group project management
 
 **Starting:** _28/03_  
 **Relevance to Assessment:** _Assignments, Practicals_  
 **Learning Resources:** [Having daily stand-up meetings](https://www.linkedin.com/learning/agile-at-work-driving-productive-agile-meetings/having-daily-stand-up-meetings-2?u=2223545)  
-**Practical:** [Group Setup](#prac-6---group-setup)
+**Practical:**  [WordPress Child Themes](#prac-5---wordpress-child-themes)
 
 ## Week 7 - PHP Programming
 
@@ -117,7 +118,7 @@ Examples of good (higher marks) insight might be:
 - [Introducing PHP](https://www.linkedin.com/learning/learning-php-2/welcome?u=2223545)
 - [PHP with MySQL Essential Training](https://www.linkedin.com/learning/php-with-mysql-essential-training-1-the-basics/welcome?u=2223545)
 
-**Practical:** [PHP](#prac-7---php) & [Group Project Work](#pracs-7-10---group-project-work)  
+**Practical:** [Group Setup](#prac-6---group-setup) 
 
 ## Week 8 - WordPress: Developing Custom Themes
 
@@ -128,7 +129,7 @@ Examples of good (higher marks) insight might be:
 - [WordPress: Building Themes from Scratch Using Underscores](https://www.linkedin.com/learning/wordpress-building-themes-from-scratch-using-underscores-2/welcome) or [WordPress: Building Progressive Themes with WP Rig](https://www.linkedin.com/learning/wordpress-building-progressive-themes-with-wp-rig-2)
 - [DRY Development](https://www.lynda.com/WordPress-tutorials/WordPress-Developer-Tips-DRY-Development/174281-2.html)
 
-**Practical:** [Group Project Work](#pracs-7-10---group-project-work)
+**Practical:** [PHP](#prac-7---php) & [Group Project Work](#pracs-7-10---group-project-work)  
 
 ## Lecture Recess (05/04)
 
@@ -137,7 +138,7 @@ Examples of good (higher marks) insight might be:
 **Starting:** _25/04_  
 **Relevance to Assessment:** _Assignments, Practicals_  
 **Learning Resources:** [Sass Essential Training](https://www.linkedin.com/learning/sass-essential-training/understanding-sass?u=2223545)  
-**Practical:** [Sass](#prac-9---sass) & [Group Project Work](#pracs-7-10---group-project-work)
+**Practical:**  [Group Project Work](#pracs-7-10---group-project-work)
 
 ## Week 10 - UX (User Experience) Design
 
@@ -148,7 +149,7 @@ Examples of good (higher marks) insight might be:
 - [User Experience for Web Design](https://www.linkedin.com/learning/user-experience-for-web-design/welcome?u=2223545)
 - [UX Foundations: Information Architecture](https://www.linkedin.com/learning/ux-foundations-information-architecture/welcome?u=2223545)
 
-**Practical:** [Group Project Work](#pracs-7-10---group-project-work)
+**Practical:** [Sass](#prac-9---sass) & [Group Project Work](#pracs-7-10---group-project-work)
 
 ## Week 11 - Securing WordPress
 
