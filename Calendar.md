@@ -62,7 +62,7 @@ Examples of good (higher marks) insight might be:
 
 **Starting:** _21/02_  
 **Relevance to Assessment:** _Assignments, Practicals_  
-**Learning Resources:** [Introduction to Web Design and Development](https://www.linkedin.com/learning/introduction-to-web-design-and-development/welcome?u=2223545)  
+**Learning Resources:** [Introduction to Web Design and Development](https://www.linkedin.com/learning/introduction-to-web-design-and-development-14628245/)  
 **Practical:** No prac in week 1 
 
 ## Week 2 - Overview of CMSs
