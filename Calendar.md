@@ -7,10 +7,10 @@ The weekly schedule is planned so that you (in order):
 
 1. **Lecture** - Watch the lecture recordings (on LearnJCU)
 2. **Independent Learning** - Watch the learning videos or do other explicit learning and record your learning in your learning journal
-3. **Practical** - Start working on the related practical task/s (due in/by your session the following week)
+3. **Practical** - Start working on the related practical task/s
 4. **Help Session** - attend the in-class lecture or online session for extra demos, tips, challenges and to ask questions.
 
-> For example, the learning videos/courses listed for Week 5 (developing child themes) should be watched following the Week 5 lecture and before you come to the week 5 session. Once you've learned from those, start work on prac 5, which would be due in week 6.
+> For example, the learning videos/courses listed for Week 5 (developing child themes) should be watched following the Week 5 lecture. Once you've learned from those, start work on prac 5, which would be due in week 6.
 
 ## Lectures
 
@@ -20,7 +20,7 @@ PowerPoint lecture notes and video recordings can all be found on [LearnJCU](htt
 
 Each week, you will receive a mark for participating in these practical sessions effectively and achieving the goals (tasks) set for you.
 
-Ensure that you upload your practical work and complete your journal entry properly before the end of the week.
+Ensure that you upload your practical work and a link to your completed journal entry properly before the end of the week. You do need to complete a proper learning journal entry for every week.
 
 ### Learning Journal Contents
 
@@ -175,7 +175,7 @@ Examples of good (higher marks) insight might be:
 
 >**Task:** Your task in the first prac is to make a _very_ simple website for your _startup business_ for assignment 1 and publish it online (submit the URL). The site should have at least 3 pages (or sections for a single-page design) and contain enough content that a reasonable person would understand your startup business; including text and images.
 
->**Submit:** A link to your site.
+>**Submit:** A link to your site. You must also submit a link to your learning journal every week.
 
 Although your assignments are to be done using a CMS, this prac asks you to create a static website.  
 You are welcome to use [Bootstrap](http://getbootstrap.com) or any other non-CMS technology, including templates/examples you find online, BUT you may **NOT** use a site builder like Wix, SquareSpace, Weebly... You need to write the HTML yourself as that's the learning outcome here.
@@ -206,7 +206,7 @@ If you did _not_ finish prac 1 (including uploading), then you should note that 
 
 >**Task:** make a start on assignment 1 using the [Joomla CMS](http://joomla.org). Again, it can be very simple at this stage. Your new site should look different than a default Joomla install and look like a site for your startup, so customise/change the template and its properties and make sure you have pages/text/images appropriate for your startup.
 
->**Submit:** A link to your Joomla site
+>**Submit:** A link to your Joomla site (and of course, every week, a link to your journal entry)
 
 For now (this prac and assignment 1), you may work directly on the live site online (e.g., use the 1-click Joomla installer through a hosting provider), but later you will need to have a local development environment with your sites installed there.
 
