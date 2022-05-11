@@ -348,11 +348,14 @@ If you like, you can fork [The Advice Shop site](https://github.com/lindsaymarkw
 
 >**Task:** stand-up meeting + group rehearsal of presentation
 
->**Submit:** Either a live rehearsal (nothing to submit on LearnJCU) or a video of your rehearsal.
+>**Submit:** One per group, submit a video of your rehearsal.
 
 The week before your presentation, you should do a "tech check" (make sure your laptop works on the equipment and test what you want to display so it's easy for everyone to see) and run through a practice of your presentation. Don't worry if your presentation is not "finished" at this stage. You can start rehearsing with an unfinished plan or slide deck, and you will more readily see where your gaps are. The more you rehearse, the better you'll be.
 
 Aim to run through your presentation 3 times. After each time, discuss the areas that need improvement, then improve those and rehearse again. Use the assignment document for details of requirements and expectations. As you evaluate your group's practice presentations, you can "mark" them with the supplied rubric - to help identify areas to work on.
+
+Practise making a video and checking your time matches the duration requirements.  
+Do your microphones sound clear, cameras work well, lighting OK?  
 
 Remember to plan and practise a _realistic demonstration_.
 
