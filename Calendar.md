@@ -22,7 +22,9 @@ Each week, you will receive a mark for participating in these practical sessions
 
 Ensure that you upload your practical work and a link to your completed journal entry properly before the end of the week. You do need to complete a proper learning journal entry for every week.
 
-### Learning Journal Contents
+### Learning Journals
+
+See the separate Wiki page on [[Learning Journals]]
 
 Create your Learning Journal as a GitHub repo and do each week's entry as a new markdown (.md) file.  
 For each prac submission, submit the link directly to the week's entry (not the repo, but the page).  
