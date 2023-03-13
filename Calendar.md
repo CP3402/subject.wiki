@@ -150,8 +150,8 @@ If you do not have any other preference, we suggest customising a [Bootstrap exa
 
 If you have your own laptop, now might be a good time to start getting the following installed and setup:
 
-- [PHPStorm](https://www.jetbrains.com/phpstorm/) (with [JetBrains account](https://www.jetbrains.com/shop/eform/students)) or [VS Code](https://code.visualstudio.com/) or [Atom IDE](http://atom.io) or whatever you prefer.
-- [Vagrant](http://vagrantup.com) - See Resources for details
+- [VS Code](https://code.visualstudio.com/) or [PHPStorm](https://www.jetbrains.com/phpstorm/) (with [JetBrains account](https://www.jetbrains.com/shop/eform/students)) or whatever you prefer - as long as it's excellent.
+- Vagrant, Docker, etc. - See [[Resources]] for details
 - Slack, Trello and their mobile apps
 
 ## Prac 2 - Joomla CMS
