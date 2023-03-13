@@ -49,7 +49,7 @@ See the separate Wiki page on [[Learning Journals]]
 **Relevance to Assessment:** _Assignments, Practicals, Presentation_  
 **Learning Resources:**
 
-- [Mapping the Modern Web Design Process](https://www.linkedin.com/learning/mapping-the-modern-web-design-process/welcome?u=2223545)
+- [Mapping the Modern Web Design Process](https://www.linkedin.com/learning/mapping-the-modern-web-design-process)
 - [Version Control for Everyone](https://www.linkedin.com/learning/version-control-for-everyone-2/version-control-it-s-not-just-for-programmers?u=2223545)
 - [Migrating WordPress with WP Migrate DB and DB pro](https://www.linkedin.com/learning/migrating-wordpress-with-wp-migrate-db-and-db-pro/welcome?u=2223545)
 
