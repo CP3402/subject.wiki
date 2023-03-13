@@ -175,7 +175,7 @@ You can re-use everything from the site you made last week in Joomla, so this ta
 **Group formation:** Soon (not yet), you will start work on your major group project, and so we need to form your groups. You are free to choose your own groups, but this week we will complete a "job interview style" exercise to try and enhance our chances of choosing well.  
 Group size = 4 people (we will accept groups of 3 or 5 only where necessary due to class size)
  
-**External students:** do this via public Slack messages in #externalcp3402  
+**External students:** do this during your weekly **online seminar** and Slack messages in #cp3402  
 
 **Internal students:** meet with everyone else in the class (round robin style) and conduct a **one minute** interview, taking notes.  
 Think about questions that could help you probe for attributes of good group members... working style, availability, diligence, shared expectations...  
