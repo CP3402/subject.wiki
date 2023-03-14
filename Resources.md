@@ -53,7 +53,7 @@ Here are some things to get you started with Vagrant:
 
 [Docker-Compose](https://docs.docker.com/compose) is how you want to run multiple containers at once in a single system (don't do it manually).
 
-[Quickstart: Compose and WordPress](https://docs.docker.com/compose/wordpress) - When you have docker and docker-compose installed, use the instructions (and `docker-compose.yml` file) here to run Wordpress, which should then be available at <http://localhost:8000>
+[Quickstart: Compose and WordPress](https://github.com/docker/awesome-compose/tree/master/official-documentation-samples/wordpress/) - When you have docker and docker-compose installed, use the instructions (and `docker-compose.yml` file) here to run Wordpress, which should then be available at <http://localhost:8000>
 
 [Here's a docker blog post about running WordPress on AWS](https://www.docker.com/blog/deploying-wordpress-to-the-cloud/)
 
