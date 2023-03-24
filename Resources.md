@@ -9,6 +9,12 @@ Check dates and versions on any of these resources to judge whether they are sui
 Not everything that is 'old' is useless.  
 Not everything will be right for your OS or experience or... you need to make considered judgements by learning and trying a range of options.
 
+In addition to the technical learning like WordPress, web design, etc. the subject has a strong focus on employability.  
+Take the time to learn what you need to make yourself more employable.
+
+- [JCU's Employability Edge](https://www.jcu.edu.au/employability-edge)
+
+
 ## Hosting
 
 Here are some free options for Web hosting suitable for your CMS sites.
