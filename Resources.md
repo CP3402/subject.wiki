@@ -3,6 +3,8 @@
 
 At [https://www.linkedin.com/learning/](https://www.linkedin.com/learning/), you will find most of the WordPress learning resources you will need in the subject, and more. Make sure that you schedule your time each week to watch and practise. [JCU details about accessing via SSO can be found here](https://www.jcu.edu.au/library/learn/linkedinlearning)
 
+You can find lots of online resources. Consider the [ACS Newsletter](https://ia.acs.org.au/content/ia/article/2021/devops--recruit-internally-and-upskill-.html) and other industry publications, sites, etc.
+
 Check dates and versions on any of these resources to judge whether they are suitable for you.  
 Not everything that is 'old' is useless.  
 Not everything will be right for your OS or experience or... you need to make considered judgements by learning and trying a range of options.
@@ -35,7 +37,7 @@ Here are some things to get you started with Vagrant:
 * 3 popular Vagrant configurations for Wordpress are:
   * [WPDistillery](https://github.com/flurinduerst/WPDistillery) uses ScotchBox with WordPress installed (also getting old)
   * Lindsay's version of WPDistillery customised to use <http://192.168.33.10:8080> for use in JCU's Mac labs: [https://github.com/lindsaymarkward/WPDistillery](https://github.com/lindsaymarkward/WPDistillery)
-  * VCCW: [http://vccw.cc/](http://vccw.cc/)
+  * VCCW: [http://vccw.cc/](https://github.com/vccw-team/vccw)
   * VVV: [https://github.com/Varying-Vagrant-Vagrants/VVV](https://github.com/Varying-Vagrant-Vagrants/VVV). VVV is popular (lots of stars on GitHub) but is kind of overkill for CP3402. It sets up multiple sites and is "ideal for developing themes and plugins as well as for contributing to WordPress core".
 * Here's Lindsay's [Vagrant project for running WordPress on AWS](https://github.com/lindsaymarkward/awswordpress). This is not for local environments, but deploying on AWS. Everything you can do with this you can do directly on AWS (Console) but this uses Vagrant to automate things. See the README for more details including setting up AWS, passwordless SSH and Wordmove.
 * [https://github.com/welaika/wordmove](https://github.com/welaika/wordmove) - a handy command-line tool for copying (deploying) from your Vagrant localhost environment to other (staging/production) sites:  
