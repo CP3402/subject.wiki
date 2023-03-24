@@ -3,7 +3,7 @@
 
 At [https://www.linkedin.com/learning/](https://www.linkedin.com/learning/), you will find most of the WordPress learning resources you will need in the subject, and more. Make sure that you schedule your time each week to watch and practise. [JCU details about accessing via SSO can be found here](https://www.jcu.edu.au/library/learn/linkedinlearning)
 
-You can find lots of online resources. Consider the [ACS Newsletter](https://ia.acs.org.au/content/ia/article/2021/devops--recruit-internally-and-upskill-.html) and other industry publications, sites, etc.
+You can find lots of online resources. Consider the [ACS Newsletter (here's an article on DevOps)](https://ia.acs.org.au/content/ia/article/2021/devops--recruit-internally-and-upskill-.html) and other industry publications, sites, etc.
 
 Check dates and versions on any of these resources to judge whether they are suitable for you.  
 Not everything that is 'old' is useless.  
