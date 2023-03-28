@@ -32,7 +32,11 @@ Here are some free options for Web hosting suitable for your CMS sites.
 * [EducationHost - free via this GitHub Education Pack](https://education.github.com/pack) (not fully tested)
 * For static (no PHP, no database) sites, you can use [GitHub Pages](https://pages.github.com/)
 
-## Vagrant
+## Local Environments
+
+[WordPress has a page about installing WordPress locally on your own computer](https://wordpress.org/documentation/article/installing-wordpress-on-your-own-computer/)
+
+### Vagrant
 
 [Vagrant](http://vagrantup.com) is a fabulous tool for configuring and running Virtual Environments on your local computer. To use it, you will need [VirtualBox](https://www.virtualbox.org/).  
 Note: Apple Silicon (M1) does not support VirtualBox as it's a totally different architecture (ARM instead of x86).
@@ -55,7 +59,7 @@ Here are some things to get you started with Vagrant:
 * [vagrantmanager.com](http://vagrantmanager.com) - Mac GUI for managing Vagrant boxes
 * [ScotchBox](https://github.com/scotch-io/scotch-box) - A popular (but somewhat out-of-date) Vagrant box for a more generic Web server (LAMP stack; no CMS installed)
 
-## Docker
+### Docker
 
 [Docker](https://www.docker.com/) is different from Vagrant in that it does not create a full virtual machine/environment, but uses **containers** to provide parts of a development or production environment, and uses the base OS to provide the rest. You can find docker containers for wordpress, nginx, mysql, phpmyadmin, etc. You can use docker to create the same containers for both local and remote environments... which is one of the main advantages.
 
