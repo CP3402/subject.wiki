@@ -35,13 +35,13 @@ See the separate Wiki page on [[Learning Journals]]
 ## Week 2 - Overview of CMSs
  
 **Relevance to Assessment:** _Assignments, Practicals_  
-**Learning Resources:** [WordPress Essential Training](https://www.linkedin.com/learning/wordpress-5-essential-training/wordpress-an-introduction?u=2223545)  
+**Learning Resources:** [WordPress Essential Training](https://www.linkedin.com/learning/wordpress-5-essential-training/wordpress-an-introduction)  
 **Practical:** [Basic Web Design](#prac-1---basic-web-design)
 
 ## Week 3 - WordPress: installation, settings, content, navigation, using themes and plugins
 
 **Relevance to Assessment:** _Assignments, Practicals_  
-**Learning Resources:** [WordPress Workflows](https://www.linkedin.com/learning/wordpress-workflows-2015/welcome?u=2223545)  
+**Learning Resources:** [WordPress Workflows](https://www.linkedin.com/learning/wordpress-workflows-2015)  
 **Practical:** [Joomla CMS](#prac-2---joomla-cms)
 
 ## Week 4 - Development and deployment workflows
@@ -50,8 +50,8 @@ See the separate Wiki page on [[Learning Journals]]
 **Learning Resources:**
 
 - [Mapping the Modern Web Design Process](https://www.linkedin.com/learning/mapping-the-modern-web-design-process)
-- [Version Control for Everyone](https://www.linkedin.com/learning/version-control-for-everyone-2/version-control-it-s-not-just-for-programmers?u=2223545)
-- [Migrating WordPress with WP Migrate DB and DB pro](https://www.linkedin.com/learning/migrating-wordpress-with-wp-migrate-db-and-db-pro/welcome?u=2223545)
+- [Version Control for Everyone](https://www.linkedin.com/learning/version-control-for-everyone-2)
+- [Migrating WordPress with WP Migrate DB and DB pro](https://www.linkedin.com/learning/migrating-wordpress-with-wp-migrate-db-and-db-pro)
 
 **Practical:** [WordPress CMS & Group Interviews](#prac-3---wordpress-cms--group-interviews)
 
@@ -60,15 +60,15 @@ See the separate Wiki page on [[Learning Journals]]
 **Relevance to Assessment:** _Assignments, Practicals_  
 **Learning Resources:**
 
-- [WordPress: Building Child Themes](https://www.linkedin.com/learning/wordpress-building-child-themes-3/level-up-to-wordpress-developer?u=2223545)
-- [Design Responsive WordPress Themes in the Browser](https://www.linkedin.com/learning/learning-responsive-web-design-in-the-browser/design-responsive-wordpress-themes-in-the-browser?u=2223545)
+- [WordPress: Building Child Themes](https://www.linkedin.com/learning/wordpress-building-child-themes-3/)
+- [Design Responsive WordPress Themes in the Browser](https://www.linkedin.com/learning/learning-responsive-web-design-in-the-browser)
 
 **Practical:** [Local Development & Deployment](#prac-4---local-development--deployment)
 
 ## Week 6 - Project/client introduction, group project management
 
 **Relevance to Assessment:** _Assignments, Practicals_  
-**Learning Resources:** [Having daily stand-up meetings](https://www.linkedin.com/learning/agile-at-work-driving-productive-agile-meetings/having-daily-stand-up-meetings-2?u=2223545)  
+**Learning Resources:** [Having daily stand-up meetings](https://www.linkedin.com/learning/agile-at-work-driving-productive-agile-meetings/having-daily-stand-up-meetings-2)  
 **Practical:**  [WordPress Child Themes](#prac-5---wordpress-child-themes)
 
 ## Week 7 - PHP Programming
@@ -76,8 +76,8 @@ See the separate Wiki page on [[Learning Journals]]
 **Relevance to Assessment:** _Assignments, Practicals_  
 **Learning Resources:**
 
-- [Introducing PHP](https://www.linkedin.com/learning/learning-php-2/welcome?u=2223545)
-- [PHP with MySQL Essential Training](https://www.linkedin.com/learning/php-with-mysql-essential-training-1-the-basics/welcome?u=2223545)
+- [Introducing PHP](https://www.linkedin.com/learning/learning-php-2)
+- [PHP with MySQL Essential Training](https://www.linkedin.com/learning/php-with-mysql-essential-training-1-the-basics)
 
 **Practical:** [Group Setup](#prac-6---group-setup) 
 
@@ -94,7 +94,7 @@ See the separate Wiki page on [[Learning Journals]]
 ## Week 9 - CSS pre-processing with Sass
 
 **Relevance to Assessment:** _Assignments, Practicals_  
-**Learning Resources:** [Sass Essential Training](https://www.linkedin.com/learning/sass-essential-training/understanding-sass?u=2223545)  
+**Learning Resources:** [Sass Essential Training](https://www.linkedin.com/learning/sass-essential-training/)  
 **Practical:**  [Group Project Work](#pracs-7-10---group-project-work)
 
 ## Week 10 - UX (User Experience) Design
@@ -102,26 +102,26 @@ See the separate Wiki page on [[Learning Journals]]
 **Relevance to Assessment:** _Assignments, Practicals_  
 **Learning Resources:**
 
-- [User Experience for Web Design](https://www.linkedin.com/learning/user-experience-for-web-design/welcome?u=2223545)
-- [UX Foundations: Information Architecture](https://www.linkedin.com/learning/ux-foundations-information-architecture/welcome?u=2223545)
+- [User Experience for Web Design](https://www.linkedin.com/learning/user-experience-for-web-design)
+- [UX Foundations: Information Architecture](https://www.linkedin.com/learning/ux-foundations-information-architecture)
 
 **Practical:** [Sass](#prac-9---sass) & [Group Project Work](#pracs-7-10---group-project-work)
 
 ## Week 11 - Securing WordPress
 
 **Relevance to Assessment:** _Assignments, Practicals_  
-**Learning Resources:** [WordPress: Developing Secure Sites](https://www.linkedin.com/learning/wordpress-developing-secure-sites/welcome?u=2223545)  
+**Learning Resources:** [WordPress: Developing Secure Sites](https://www.linkedin.com/learning/wordpress-developing-secure-sites)  
 **Practical:** [Group Project Work](#pracs-7-10---group-project-work)
 
 ## Week 12 - Presentation Skills
 
 **Relevance to Assessment:** _Assignments, Practicals_  
-**Learning Resources:** [Learning Graphic Design: Presentations](https://www.linkedin.com/learning/learning-graphic-design-presentations/welcome?u=2223545)  
+**Learning Resources:** [Learning Graphic Design: Presentations](https://www.linkedin.com/learning/learning-graphic-design-presentations)  
 **Practical:** [Presentation Rehearsals](#prac-11---presentation-rehearsals)
 
 ## Week 13 - Web careers in the modern IT industry
 
-**Learning Resources:** [Web Career Clinic](https://www.linkedin.com/learning/web-career-clinic/welcome?u=2223545)  
+**Learning Resources:** [Web Career Clinic](https://www.linkedin.com/learning/web-career-clinic)  
 
 # Practicals
 
@@ -236,7 +236,7 @@ Work can usually be demonstrated by way of GitHub commits (for code, not content
 
 Think of each week as a _sprint_.  
 Each of these practicals will start with a **stand-up meeting** for your group.  
-[Here is a short video about stand-ups to help everyone understand them](https://www.linkedin.com/learning/agile-at-work-driving-productive-agile-meetings/having-daily-stand-up-meetings-2?u=2223545).
+[Here is a short video about stand-ups to help everyone understand them](https://www.linkedin.com/learning/agile-at-work-driving-productive-agile-meetings/having-daily-stand-up-meetings-2).
 
 Make sure you actually **stand** for your meeting! THIS is what many industry teams do every single day, so these meetings are preparing you for the industry.  
 
