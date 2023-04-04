@@ -95,7 +95,8 @@ See the separate Wiki page on [[Learning Journals]]
 
 **Relevance to Assessment:** _Assignments, Practicals_  
 **Learning Resources:** [Sass Essential Training](https://www.linkedin.com/learning/sass-essential-training/)  
-**Practical:**  [Group Project Work](#pracs-7-10---group-project-work)
+**Practical:** [Learning Experiment](#prac-7---learning-experiment) 
+
 
 ## Week 10 - UX (User Experience) Design
 
@@ -273,6 +274,17 @@ If you like, you can fork [The Advice Shop site](https://github.com/lindsaymarkw
 - **Include** - make two (2) pages that include a common header and/or footer using include
 
 **DON'T FORGET to do your group work too!!**
+
+## Prac 8 - Learning Experiments
+
+This prac only requires a **learning journal**.
+
+For this week, do some kind of *"learning experiment"* (or experiments). Use some form of the scientific method with a theory and test.  
+Determine a theory you have about a learning activity or method that you think might help you learn better than in previous weeks. This must be testable.  
+Determine a test that would allow you to prove or disprove your theory.  
+Explain the theory and test in the "Learning Activities" section in sufficient detail that someone else could read, understand and follow your test(s).
+
+As usual, describe your learning insights in the final section of your journal.
 
 ## Prac 9 - Sass
 
