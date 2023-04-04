@@ -95,7 +95,7 @@ See the separate Wiki page on [[Learning Journals]]
 
 **Relevance to Assessment:** _Assignments, Practicals_  
 **Learning Resources:** [Sass Essential Training](https://www.linkedin.com/learning/sass-essential-training/)  
-**Practical:** [Learning Experiment](#prac-7---learning-experiment) 
+**Practical:** [Learning Experiments](#prac-8---learning-experiments) 
 
 
 ## Week 10 - UX (User Experience) Design
