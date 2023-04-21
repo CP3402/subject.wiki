@@ -255,7 +255,7 @@ After your short (no more than 5 minutes) meeting, get to work developing your p
 
 Make sure you continue to research modern development workflows and adjust your team's workflow as you learn and try things out. You should be working with multiple _local_ development environments (one per member), a _staging_ environment, and a _production_ environment.
 
-Use **GitHub** to keep track of changes to code. You should probably set your repo to track your `wp-content` folder, NOT everything inside core WordPress files. Use a .gitignore and/or remove files that you don't need to track (like other themes).
+Use **GitHub** to keep track of changes to your theme code. You should probably set your repo root folder to be the theme root folder, NOT everything inside core WordPress files. Additionally, your project documentation should be in this repo.
 
 ## Prac 7 - PHP
 
