@@ -330,7 +330,8 @@ See the assignment document for all presentation details.
 ## Prac 11 - Final Learning Journal
 
 Please re-read the [expectations and guidelines](Learning-Journals) to make sure your final journal is **excellent**.  
-
+Use what you've learned through the marks and feedback up to now to do your best work.  
+Check and edit your writing, and ensure you would be proud to show this journal entry to a potential employer.
 
 
 © Lindsay Ward, [James Cook University](http://www.jcu.edu.au/)
