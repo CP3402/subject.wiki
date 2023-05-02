@@ -310,7 +310,7 @@ As usual, describe your learning insights in the final section of your journal.
 
 **DON'T FORGET to do your group work too!!**
 
-## Prac 11 - Presentation Rehearsals
+## Prac 10 - Presentation Rehearsals
 
 >**Task:** stand-up meeting + group rehearsal of presentation
 
@@ -326,5 +326,11 @@ Do your microphones sound clear, cameras work well, lighting OK?
 Remember to plan and practise a _realistic demonstration_.
 
 See the assignment document for all presentation details.
+
+## Prac 11 - Final Learning Journal
+
+Please re-read the [expectations and guidelines](Learning-Journals) to make sure your final journal is **excellent**.  
+
+
 
 © Lindsay Ward, [James Cook University](http://www.jcu.edu.au/)
