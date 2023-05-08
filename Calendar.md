@@ -300,15 +300,6 @@ As usual, describe your learning insights in the final section of your journal.
 - mixins
 - extend/inheritance
 
-**Note:** To use Sass on the JCU Lab Macs: (outdated)
-
-- As the installation instructions say, you can install Sass by downloading the package for your operating system [from GitHub](https://github.com/sass/dart-sass/releases/latest) and [adding it to your `PATH`](https://katiek2.github.io/path-doc/).
-- Test it using, as an example, `sass input.scss output.css`  
-    You can then **watch** for changes, using `sass --watch styles:styles` (where `styles` is both the input and output directory)
-- _Optional: If you like you can install a task runner like Grunt or Gulp in the Linux VM, then setup a Gruntfile (e.g. [like this one](https://github.com/lindsaymarkward/theadviceshop/blob/sassy/Gruntfile.js)) and run grunt/gulp in your VM terminal._
-- You can then use whatever editor you want to edit your Sass code (e.g. PHPStorm on the Mac) and Grunt or the watcher will auto-update your CSS code when it detects changes.
-- Alternatively, you could install Sass in a Linux VM like the one that has been customised to suit the labs: [https://github.com/lindsaymarkward/WPDistillery](https://github.com/lindsaymarkward/WPDistillery)
-
 **DON'T FORGET to do your group work too!!**
 
 ## Prac 10 - Presentation Rehearsals
