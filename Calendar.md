@@ -118,11 +118,12 @@ See the separate Wiki page on [[Learning Journals]]
 
 **Relevance to Assessment:** _Assignments, Practicals_  
 **Learning Resources:** [Learning Graphic Design: Presentations](https://www.linkedin.com/learning/learning-graphic-design-presentations)  
-**Practical:** [Presentation Rehearsals](#prac-11---presentation-rehearsals)
+**Practical:** [Presentation Rehearsals](#prac-10---presentation-rehearsals)
 
 ## Week 13 - Web careers in the modern IT industry
 
 **Learning Resources:** [Web Career Clinic](https://www.linkedin.com/learning/web-career-clinic)  
+**Practical:** [Final Learning Journal](#prac-11---final-learning-journal)
 
 # Practicals
 
