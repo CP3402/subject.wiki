@@ -1,16 +1,14 @@
-# CP3402 Calendar (13 weeks)
+# CP3402 Calendar
 
-**Weeks:** | [1](#week-1---subject-intro--web-design-basics) | [2](#week-2---overview-of-cmss) | [3](#week-3---wordpress-installation-settings-content-navigation-using-themes-and-plugins) | [4](#week-4---development-and-deployment-workflows) | [5](#week-5---wordpress-developing-child-themes) | [6](#week-6---projectclient-introduction-group-project-management) | [7](#week-7---php-programming) | [8](#week-8---wordpress-developing-custom-themes) | [9](#week-9---css-pre-processing-with-sass) | [10](#week-10---ux-user-experience-design) | [11](#week-11---securing-wordpress) | [12](#week-12---presentation-skills) | [13](#week-13---web-careers-in-the-modern-it-industry) | [Practicals](#practicals) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+**Weeks:** | [1](#week-1---subject-intro--web-design-basics) | [2](#week-2---overview-of-cmss) | [3](#week-3---wordpress-installation-settings-content-navigation-using-themes-and-plugins) | [4](#week-4---development-and-deployment-workflows) | [5](#week-5---wordpress-developing-child-themes) | [6](#week-6---projectclient-introduction-group-project-management) | [7](#week-7---php-programming) | [8](#week-8---wordpress-developing-custom-themes) | [9](#week-9---css-pre-processing-with-sass) | [10](#week-10---securing-wordpress) | [Practicals](#practicals) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
 The weekly schedule is planned so that you (in order):
 
 1. **Lecture** - Watch the lecture recordings (on LearnJCU)
 2. **Independent Learning** - Watch the learning videos or do other explicit learning and record your learning in your learning journal
 3. **Practical** - Start working on the related practical task/s
-4. **Help Session** - attend the in-class lecture or online session for extra demos, tips, challenges and to ask questions.
-
-> For example, the learning videos/courses listed for Week 5 (developing child themes) should be watched following the Week 5 lecture. Once you've learned from those, start work on prac 5, which would be due in week 6.
+4. **In-Class Session** - attend the in-class seminar for extra demos, tips, challenges and to ask questions.
 
 ## Lectures
 
@@ -30,19 +28,19 @@ See the separate Wiki page on [[Learning Journals]]
 
 **Relevance to Assessment:** _Assignments, Practicals_  
 **Learning Resources:** [Introduction to Web Design and Development](https://www.linkedin.com/learning/introduction-to-web-design-and-development-14628245/)  
-**Practical:** No prac in week 1 
+**Practical:** [Basic Web Design](#prac-1---basic-web-design)
 
 ## Week 2 - Overview of CMSs
  
 **Relevance to Assessment:** _Assignments, Practicals_  
 **Learning Resources:** [WordPress Essential Training](https://www.linkedin.com/learning/wordpress-5-essential-training/wordpress-an-introduction)  
-**Practical:** [Basic Web Design](#prac-1---basic-web-design)
+**Practical:** [Joomla CMS](#prac-2---joomla-cms)
 
 ## Week 3 - WordPress: installation, settings, content, navigation, using themes and plugins
 
 **Relevance to Assessment:** _Assignments, Practicals_  
 **Learning Resources:** [WordPress Workflows](https://www.linkedin.com/learning/wordpress-workflows-2015)  
-**Practical:** [Joomla CMS](#prac-2---joomla-cms)
+**Practical:** [WordPress CMS & Group Interviews](#prac-3---wordpress-cms--group-interviews)
 
 ## Week 4 - Development and deployment workflows
 
@@ -53,7 +51,8 @@ See the separate Wiki page on [[Learning Journals]]
 - [Version Control for Everyone](https://www.linkedin.com/learning/version-control-for-everyone-2)
 - [Migrating WordPress with WP Migrate DB and DB pro](https://www.linkedin.com/learning/migrating-wordpress-with-wp-migrate-db-and-db-pro)
 
-**Practical:** [WordPress CMS & Group Interviews](#prac-3---wordpress-cms--group-interviews)
+**Practical:** [Local Development & Deployment](#prac-4---local-development--deployment)
+
 
 ## Week 5 - WordPress: Developing Child Themes
 
@@ -63,13 +62,14 @@ See the separate Wiki page on [[Learning Journals]]
 - [WordPress: Building Child Themes](https://www.linkedin.com/learning/wordpress-building-child-themes-3/)
 - [Design Responsive WordPress Themes in the Browser](https://www.linkedin.com/learning/learning-responsive-web-design-in-the-browser)
 
-**Practical:** [Local Development & Deployment](#prac-4---local-development--deployment)
+**Practical:**  [WordPress Child Themes](#prac-5---wordpress-child-themes)
+
 
 ## Week 6 - Project/client introduction, group project management
 
 **Relevance to Assessment:** _Assignments, Practicals_  
 **Learning Resources:** [Having daily stand-up meetings](https://www.linkedin.com/learning/agile-at-work-driving-productive-agile-meetings/having-daily-stand-up-meetings-2)  
-**Practical:**  [WordPress Child Themes](#prac-5---wordpress-child-themes)
+**Practical:** [Group Setup](#prac-6---group-setup) 
 
 ## Week 7 - PHP Programming
 
@@ -79,7 +79,8 @@ See the separate Wiki page on [[Learning Journals]]
 - [Introducing PHP](https://www.linkedin.com/learning/learning-php-2)
 - [PHP with MySQL Essential Training](https://www.linkedin.com/learning/php-with-mysql-essential-training-1-the-basics)
 
-**Practical:** [Group Setup](#prac-6---group-setup) 
+**Practical:** [PHP](#prac-7---php) & [Group Project Work](#pracs-7-10---group-project-work)  
+
 
 ## Week 8 - WordPress: Developing Custom Themes
 
@@ -89,41 +90,20 @@ See the separate Wiki page on [[Learning Journals]]
 - [WordPress: Building Themes from Scratch Using Underscores](https://www.linkedin.com/learning/wordpress-building-themes-from-scratch-using-underscores-2/welcome) or [WordPress: Building Progressive Themes with WP Rig](https://www.linkedin.com/learning/wordpress-building-progressive-themes-with-wp-rig-2)
 - [DRY Development](https://www.lynda.com/WordPress-tutorials/WordPress-Developer-Tips-DRY-Development/174281-2.html)
 
-**Practical:** [PHP](#prac-7---php) & [Group Project Work](#pracs-7-10---group-project-work)  
+**Practical:** [Learning Experiments](#prac-8---learning-experiments) 
 
 ## Week 9 - CSS pre-processing with Sass
 
 **Relevance to Assessment:** _Assignments, Practicals_  
 **Learning Resources:** [Sass Essential Training](https://www.linkedin.com/learning/sass-essential-training/)  
-**Practical:** [Learning Experiments](#prac-8---learning-experiments) 
+**Practical:** [Sass](#prac-9---sass) 
 
-
-## Week 10 - UX (User Experience) Design
-
-**Relevance to Assessment:** _Assignments, Practicals_  
-**Learning Resources:**
-
-- [User Experience for Web Design](https://www.linkedin.com/learning/user-experience-for-web-design)
-- [UX Foundations: Information Architecture](https://www.linkedin.com/learning/ux-foundations-information-architecture)
-
-**Practical:** [Sass](#prac-9---sass) & [Group Project Work](#pracs-7-10---group-project-work)
-
-## Week 11 - Securing WordPress
+## Week 10 - Securing WordPress
 
 **Relevance to Assessment:** _Assignments, Practicals_  
 **Learning Resources:** [WordPress: Developing Secure Sites](https://www.linkedin.com/learning/wordpress-developing-secure-sites)  
-**Practical:** [Group Project Work](#pracs-7-10---group-project-work)
+**Practical:** [Presentation Rehearsal](#prac-10---presentation-rehearsals)
 
-## Week 12 - Presentation Skills
-
-**Relevance to Assessment:** _Assignments, Practicals_  
-**Learning Resources:** [Learning Graphic Design: Presentations](https://www.linkedin.com/learning/learning-graphic-design-presentations)  
-**Practical:** [Presentation Rehearsals](#prac-10---presentation-rehearsals)
-
-## Week 13 - Web careers in the modern IT industry
-
-**Learning Resources:** [Web Career Clinic](https://www.linkedin.com/learning/web-career-clinic)  
-**Practical:** [Final Learning Journal](#prac-11---final-learning-journal)
 
 # Practicals
 
@@ -318,12 +298,6 @@ Do your microphones sound clear, cameras work well, lighting OK?
 Remember to plan and practise a _realistic demonstration_.
 
 See the assignment document for all presentation details.
-
-## Prac 11 - Final Learning Journal
-
-Please re-read the [expectations and guidelines](Learning-Journals) to make sure your final journal is **excellent**.  
-Use what you've learned through the marks and feedback up to now to do your best work.  
-Check and edit your writing, and ensure you would be proud to show this journal entry to a potential employer.
 
 
 © Lindsay Ward, [James Cook University](http://www.jcu.edu.au/)
