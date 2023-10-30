@@ -24,8 +24,6 @@ Here are some free options for Web hosting suitable for your CMS sites.
 * [Digital Ocean - free via this GitHub Education Pack](https://education.github.com/pack)
 * [Microsoft Azure](https://azure.microsoft.com/en-us/free/students/) - with $100 credit for students
 * [Google Cloud Platform](https://cloud.google.com/free)  
-    Google have provided student coupons worth $50: Student Coupon Retrieval Link available by request / Slack.  
-    You will be asked for a name and email address, which needs to match the @my.jcu.edu.au domain. A confirmation email will be sent to you with a coupon code.
 * [SiteGround](https://www.siteground.com/studentsprogram) (sign up for a free account with your JCU email, but if you have used their free offer before, you can not use it again without paying).  
     Features one-click WordPress and Joomla installations.  
     See: [how to set up SSH](https://www.siteground.com/tutorials/ssh)
