@@ -24,11 +24,10 @@ Here are some free options for Web hosting suitable for your CMS sites.
 * [Digital Ocean - free via this GitHub Education Pack](https://education.github.com/pack)
 * [Microsoft Azure](https://azure.microsoft.com/en-us/free/students/) - with $100 credit for students
 * [Google Cloud Platform](https://cloud.google.com/free)  
-* [SiteGround](https://www.siteground.com/studentsprogram) (sign up for a free account with your JCU email, but if you have used their free offer before, you can not use it again without paying).  
+* For static (no PHP, no database) sites, you can use [GitHub Pages](https://pages.github.com/)
+* [SiteGround](https://www.siteground.com/studentsprogram) is only available free if you have NOT used their free offer before. Sign up for a free account with your JCU email. You may not use it for your group project.  
     Features one-click WordPress and Joomla installations.  
     See: [how to set up SSH](https://www.siteground.com/tutorials/ssh)
-* [EducationHost - free via this GitHub Education Pack](https://education.github.com/pack) (not fully tested)
-* For static (no PHP, no database) sites, you can use [GitHub Pages](https://pages.github.com/)
 
 ## Local Environments
 
