@@ -77,3 +77,14 @@ Here are some useful articles about WordPress development-deployment workflows:
 
 * [(Mac only) Sequel Pro](https://www.sequelpro.com/)
 * [(Windows and Mac) MySql Workbench](https://dev.mysql.com/downloads/workbench)
+
+<details>
+<summary>
+   <h2>Probably out of date</h2>
+</summary>
+
+These things are likely not so useful anymore, but here for reference and posterity.
+
+...
+
+</details>
