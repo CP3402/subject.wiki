@@ -77,8 +77,8 @@ Here are some useful articles about WordPress development-deployment workflows:
 
 <details>
 <summary>
-    <h2>Probably out of date</h2>
-    <p>The resources in this hidden section are likely not so useful anymore, but here for reference and posterity.</p>
+    <h2>Other - click to reveal</h2>
+    <p>The resources in this last section are likely not so useful anymore, but here for reference and posterity.</p>
 </summary>
 
 [SiteGround hosting](https://www.siteground.com/studentsprogram) is only available free if you have NOT used their free offer before. Sign up for a free account with your JCU email. You may not use it for your group project.  
