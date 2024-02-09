@@ -19,7 +19,7 @@ Take the time to learn what you need to make yourself more employable.
 
 Here are some free options for Web hosting suitable for your CMS sites.
 
-* [AWS - Amazon Web Services](https://aws.amazon.com/) - you can also [get an AWS Educate account](https://aws.amazon.com/education/awseducate) (and [some tips about using the free tier](http://www.hackpundit.com/aws-free-tier-usage-facts/))
+* [AWS - Amazon Web Services](https://aws.amazon.com/) - you can also [get an AWS Educate account](https://aws.amazon.com/education/awseducate)
 * [WordPress on AWS Lightsail](https://aws.amazon.com/getting-started/hands-on/launch-a-wordpress-website/) - this is probably the quickest way to get started
 * [Digital Ocean - free via this GitHub Education Pack](https://education.github.com/pack)
 * [Microsoft Azure](https://azure.microsoft.com/en-us/free/students/) - with $100 credit for students
