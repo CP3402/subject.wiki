@@ -18,7 +18,8 @@ PowerPoint lecture notes and video recordings can all be found on [LearnJCU](htt
 
 Each week, you will receive a mark for participating in these practical sessions effectively and achieving the goals (tasks) set for you.
 
-Ensure that you upload your practical work and a link to your completed journal entry properly before the end of the week. You do need to complete a proper learning journal entry for every week.
+Ensure that you upload your practical work and a link to your completed journal entry before the due date each week.  
+You do need to complete a learning journal entry every week.
 
 ### Learning Journals
 
@@ -111,7 +112,9 @@ See the separate Wiki page on [[Learning Journals]]
 
 >**Task:** Your task in the first prac is to make a _very_ simple website for your _startup business_ for assignment 1 and publish it online (submit the URL). The site should have at least 3 pages (or sections for a single-page design) and contain enough content that a reasonable person would understand your startup business; including text and images.
 
->**Submit:** A link to your site. You must also submit a link to your learning journal every week.
+>**Submit:** 
+> - A link to your simple website
+> - A link to your learning journal entry (every week)
 
 Although your assignments are to be done using a CMS, this prac asks you to create a static website.  
 You are welcome to use [Bootstrap](http://getbootstrap.com) or any other non-CMS technology, including templates/examples you find online, BUT you may **NOT** use a site builder like Wix, SquareSpace, Weebly... You need to write the HTML yourself as that's the learning outcome here.
@@ -120,29 +123,28 @@ Consider the content and design that your site would need to be able to achieve 
 
 ### Publishing to Web Hosting
 
-Part of this subject is for you to get used to evaluating, choosing and using site hosting.
+Part of this subject is for you to get used to evaluating, choosing and using site hosting.  
+_Publish_ your simple site online (not locally hosted) and submit the link to it.
 
-To get you started, we have arranged a **ONE TIME ONLY** deal with SiteGround. You can [sign up for a free account with your JCU email now](https://www.siteground.com/studentsprogram).
-**NOTE:** If you have used SiteGround's free offer before, you can not use it again without paying. See [Resources](resources) for other options.
-
-_Publish_ your simple site in a folder called _startup_  
-For more details on publishing to SiteGround, see their [tutorials](https://www.siteground.com/tutorials/).
-
-If you do not have any other preference, we suggest customising a [Bootstrap example](https://getbootstrap.com/docs/5.1/examples) and publishing to [GitHub Pages](https://pages.github.com) will be the easiest and give you some good experience with those useful technologies.
+If you do not have any other preference, we suggest customising a [Bootstrap example](https://getbootstrap.com/docs/) and publishing to [GitHub Pages](https://pages.github.com) will be the easiest and give you some good experience with those useful technologies.
 
 If you have your own laptop, now might be a good time to start getting the following installed and setup:
 
 - [VS Code](https://code.visualstudio.com/) or [PHPStorm](https://www.jetbrains.com/phpstorm/) (with [JetBrains account](https://www.jetbrains.com/shop/eform/students)) or whatever you prefer - as long as it's excellent.
-- Vagrant, Docker, etc. - See [[Resources]] for details
+- Docker, VirtualBox, Vagrant, etc. - See [[Resources]] for details
 - Slack, Trello and their mobile apps
 
 ## Prac 2 - Joomla CMS
 
-If you did _not_ finish prac 1 (including uploading), then you should note that you are already _falling behind!_ So, you need to allocate more time between classes to do practical work.
+If you did _not_ finish prac 1 (including uploading), then you should note that you are already _falling behind!_  
+So, you need to allocate more time between classes to do practical work.
 
->**Task:** make a start on assignment 1 using the [Joomla CMS](http://joomla.org). Again, it can be very simple at this stage. Your new site should look different than a default Joomla install and look like a site for your startup, so customise/change the template and its properties and make sure you have pages/text/images appropriate for your startup.
+>**Task:** make a start on assignment 1 using the [Joomla CMS](http://joomla.org).  
+Again, it can be very simple at this stage. Your new site should look different than a default Joomla install and look like a site for your startup, so customise/change the template and its properties and make sure you have pages/text/images appropriate for your startup.
 
->**Submit:** A link to your Joomla site (and of course, every week, a link to your journal entry)
+>**Submit:** 
+> - A link to your Joomla site
+> - A link to your learning journal entry (every week)
 
 For now (this prac and assignment 1), you may work directly on the live site online (e.g., use the 1-click Joomla installer through a hosting provider), but later you will need to have a local development environment with your sites installed there.
 
@@ -150,7 +152,9 @@ For now (this prac and assignment 1), you may work directly on the live site onl
 
 >**Task:** create a simple WordPress site for your startup (first assignment), either locally or hosted online; and complete the group-formation task described below.
 
->**Submit:** A link to your WordPress site (or you can demo this to your tutor), and (as always) a link to your learning journal (which will contain your notes from the group formation task).
+>**Submit:** 
+> - A link to your WordPress site (or you can demo this to your tutor if you did it locally)
+> - A link to your learning journal entry (which should contain notes and insights from the group formation task)
 
 You can re-use everything from the site you made last week in Joomla, so this task is focused more on learning and using WordPress rather than developing content and design for your site.
 
@@ -169,20 +173,23 @@ Note: this experience should provide you with excellent material for recording e
 
 >**Task:** Our eventual goal is to have a good local development environment setup and be able to deploy our local sites to "production". Note that you don't have to have this totally figured out today; it will take time to experiment with different options and adjust your system as you learn and try new things. 
 
->**Submit:** For this prac, you need to be able to demonstrate a dynamic site with a database (either a CMS or code+DB) running on your localhost. You can do this with screenshots that show the site and URL in your browser and a description of what you used to setup your local environment, or a live demo to your tutor.
+>**Submit:** 
+> - For this prac, you need to be able to demonstrate a dynamic site with a database (either a CMS or code & database) running on your localhost. You can do this with screenshots that show the site and URL in your browser and a description of what you used to setup your local environment, or a live demo to your tutor.
+> - A link to your learning journal entry
 
-If you're working on a JCU computer, your options for a local dev environment are more limited, but you can use [this custom version of WPDistillery vagrant](http://github.com/lindsaymarkward/WPDistillery) (or even [USB WebServer](http://usbwebserver.net/webserver)) to run a local environment. You will need to export your work to take with you when you leave.
-
-Continue to work on your sites according to the assignment requirements (e.g. have you got plugins/extensions installed?).
+Continue to work on your sites according to the assignment requirements (e.g., have you got plugins/extensions installed?).
 
 ## Prac 5 - WordPress Child Themes
 
->**Task:** using either your first assignment or another WordPress site, create a child theme with at least 6 visible customisations. 
+>**Task:** using either your first assignment or another WordPress site, create a child theme with at least 6 visible customisations.  
+> This week, create a post on your LinkedIn profile that outlines one lesson you've learned to date in this subject. You can make up something new, or copy something from your learning journal. Edit it to suit your public audience. Don't have a LinkedIn profile? Now is the time to make one... and [here's why.](https://www.australiancareersservice.com.au/industry-news/five-reasons-linkedin)
 
->**Submit:** upload a zip file of the code for your child theme.
+>**Submit:** 
+> - Upload a zip file of your child theme
+> - A link to your post on LinkedIn
+> - A link to your learning journal entry
 
-If you're using Varying Vagrant Vagrants (VVV) and the topdown dashboard, you can use it to start your new child theme.  
-Otherwise, [follow the developer docs](https://developer.wordpress.org/themes/advanced-topics/child-themes) to create a folder inside themes with the recommended naming convention, copy or create a new `style.css` file (and remember to refer to the parent theme in the comment, e.g. if the parent theme were "twentysixteen", `Template: twentysixteen`), and create `functions.php` to enqueue the style file(s), as explained in class (see notes).
+[Follow the developer docs](https://developer.wordpress.org/themes/advanced-topics/child-themes) to create a folder inside themes with the recommended naming convention, copy or create a new `style.css` file (and remember to refer to the parent theme in the comment, e.g., if the parent theme were "twentysixteen", `Template: twentysixteen`), and create `functions.php` to enqueue the style file(s), as explained in class (see notes).
 
 You might like to use your browser's **inspector** to make live changes, then copy these to your CSS file.
 
@@ -190,10 +197,14 @@ You might like to use your browser's **inspector** to make live changes, then co
 
 >**Task:** Complete setting up all of the teamwork tools, make at least one GitHub commit (see a message in your integrated/linked Slack group), and complete your group agreement in your project board. 
 
->**Submit:** Each student provide links to your teamwork tools: Slack channel, GitHub repo and Trello board or GitHub project - containing something you have contributed to the planning for your project or initial group setup.
+>**Submit:** 
+> - Each student provide links to your teamwork tools: Slack channel (and Discord if you're using it), GitHub repo and either Trello board or GitHub project - containing something you have contributed to the planning for your project or initial group setup.
+> - A link to your LinkedIn profile (showing connections with teammates)
+> - A link to your learning journal entry
 
 Please meet with your team to talk about your project plan. Start getting organised:
 
+- **CONNECT** - connect with each other on LinkedIn. You need this for your final report, so do it now.
 - **COMMUNICATION** - (everyone) You will have been added to a private group on **Slack** (check this now)
 - **VERSION CONTROL** - (everyone) Login to **GitHub**, then create or join your group's GitHub repo _**using the GitHub Classroom link provided in the assignment details.**_
     If you are first to create the GitHub repo, then when asked for your repo name, it should be the same as your Slack group team name/number so that it's easy to find (e.g., team34).
@@ -220,7 +231,8 @@ Think of each week as a _sprint_.
 Each of these practicals will start with a **stand-up meeting** for your group.  
 [Here is a short video about stand-ups to help everyone understand them](https://www.linkedin.com/learning/agile-at-work-driving-productive-agile-meetings/having-daily-stand-up-meetings-2).
 
-Make sure you actually **stand** for your meeting! THIS is what many industry teams do every single day, so these meetings are preparing you for the industry.  
+Make sure you actually **stand** for your meeting!  
+THIS is what many industry teams do every single day, so these meetings are preparing you for the industry.  
 
 These meetings are **NOT** for you to present _to_ your tutor – they are for you to discuss your work with your group. The tutor will just witness the meetings (and ask questions or add prompts if needed).
 
@@ -240,9 +252,11 @@ Use **GitHub** to keep track of changes to your theme code. You should probably 
 
 ## Prac 7 - PHP
 
->**Task:** write and run PHP code to demonstrate your understanding of the features/skills below. The content of the page/site is up to you but it must be original and cannot come from some PHP tutorial. 
+>**Task:** Write and run PHP code to demonstrate your understanding of the features/skills below. The content of the page/site is up to you but it must be original and cannot come from some PHP tutorial. 
 
->**Submit:** Upload your PHP file/s.
+>**Submit:** 
+> - Upload your PHP file/s
+> - A link to your learning journal entry 
 
 If you like, you can fork [The Advice Shop site](https://github.com/lindsaymarkward/theadviceshop), get it running, and then update it by making a proper login system and other nice enhancements.
 
@@ -258,12 +272,13 @@ If you like, you can fork [The Advice Shop site](https://github.com/lindsaymarkw
 
 ## Prac 8 - Learning Experiments
 
-This prac only requires a **learning journal**.
+> **Submit:** 
+> - A link to your learning journal entry containing write-up of your learning experiment. It's fine to use a different, more suitable, format for your journal entry this week. Use whatever works best for you and suits your content.
 
-For this week, do some kind of *"learning experiment"* (or experiments). Use some form of the scientific method with a theory and test.  
-Determine a theory you have about a learning activity or method that you think might help you learn better than in previous weeks. This must be testable.  
-Determine a test that would allow you to prove or disprove your theory.  
-Explain the theory and test in the "Learning Activities" section in sufficient detail that someone else could read, understand and follow your test(s).
+For this week, do some kind of **"learning experiment"** (or experiments). Use some form of the scientific method with a theory and test.  
+Determine a hypothesis you have about a learning activity or method that you think might help you learn better than in previous weeks. This must be testable.  
+Determine a test that would allow you to prove or disprove your hypothesis.  
+Explain the hypothesis, test, and results, in the "Learning Activities" section in sufficient detail that someone else could read, understand and follow your test(s).
 
 As usual, describe your learning insights in the final section of your journal.
 
@@ -271,7 +286,9 @@ As usual, describe your learning insights in the final section of your journal.
 
 >**Task:** demonstrate your ability to use Sass and a suitable workflow (preferably automated) for creating CSS in a simple new website (not WordPress). Again, the content of the page/site is up to you but it must be original and cannot come from some Sass tutorial.
 
->**Submit:** Upload all the files needed as part of your Sass+site including any required for your workflow (e.g., your scss file, html file/s, any setup files for something like Gulp/Grunt, etc.).
+>**Submit:** 
+> - Upload all the files needed as part of your Sass+site including any required for your workflow (e.g., your scss file, html file/s, any setup files for something like Gulp/Grunt, etc.)
+> - A link to your learning journal entry 
 
 **You must demonstrate (at least):**
 
@@ -286,7 +303,9 @@ As usual, describe your learning insights in the final section of your journal.
 
 >**Task:** stand-up meeting + group rehearsal of presentation
 
->**Submit:** One per group, submit a video of your rehearsal.
+>**Submit:** 
+> - A link to your video of your rehearsal (you could publish the video on YouTube and leave it "unlisted")
+> - A link to your learning journal entry 
 
 The week before your presentation, you should do a "tech check" (make sure your laptop works on the equipment and test what you want to display so it's easy for everyone to see) and run through a practice of your presentation. Don't worry if your presentation is not "finished" at this stage. You can start rehearsing with an unfinished plan or slide deck, and you will more readily see where your gaps are. The more you rehearse, the better you'll be.
 
