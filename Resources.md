@@ -30,10 +30,23 @@ Here are some free options for Web hosting suitable for your CMS sites.
 
 [WordPress has a page about installing WordPress locally on your own computer](https://wordpress.org/documentation/article/installing-wordpress-on-your-own-computer/)
 
+### Docker
+
+[Docker](https://www.docker.com/) is different from Vagrant (below) in that it does not create a full virtual machine/environment, but uses **containers** to provide parts of a development or production environment, and uses the base OS to provide the rest. You can find Docker containers for WordPress, NGINX, MySql, phpmyadmin, etc. You can use Docker to create the same containers for both local and remote environments... which is one of the main advantages.
+
+[Docker-Compose](https://docs.docker.com/compose) is how you want to run multiple containers at once in a single system. Don't do it manually.
+
+[Quickstart: Compose and WordPress](https://github.com/docker/awesome-compose/tree/master/official-documentation-samples/wordpress/) - When you have docker and docker-compose installed, use the instructions (and `docker-compose.yml` file) here to run Wordpress, which should then be available at <http://localhost:8000>
+
+[Here's a Docker blog post about running WordPress on AWS](https://www.docker.com/blog/deploying-wordpress-to-the-cloud/)
+
 ### Vagrant
 
+> [!WARNING] 
+> Apple Silicon (M1) does NOT support VirtualBox as it's a totally different architecture (ARM instead of x86). 
+> You cannot use Vagrant on modern Macs.
+
 [Vagrant](http://vagrantup.com) is a fabulous tool for configuring and running Virtual Environments on your local computer. To use it, you will need [VirtualBox](https://www.virtualbox.org/).  
-Note: Apple Silicon (M1) does not support VirtualBox as it's a totally different architecture (ARM instead of x86).
 
 Here are some things to get you started with Vagrant:  
 
@@ -52,16 +65,6 @@ Here are some things to get you started with Vagrant:
 
 * [vagrantmanager.com](http://vagrantmanager.com) - Mac GUI for managing Vagrant boxes
 * [ScotchBox](https://github.com/scotch-io/scotch-box) - A popular (but somewhat out-of-date) Vagrant box for a more generic Web server (LAMP stack; no CMS installed)
-
-### Docker
-
-[Docker](https://www.docker.com/) is different from Vagrant in that it does not create a full virtual machine/environment, but uses **containers** to provide parts of a development or production environment, and uses the base OS to provide the rest. You can find docker containers for wordpress, nginx, mysql, phpmyadmin, etc. You can use docker to create the same containers for both local and remote environments... which is one of the main advantages.
-
-[Docker-Compose](https://docs.docker.com/compose) is how you want to run multiple containers at once in a single system (don't do it manually).
-
-[Quickstart: Compose and WordPress](https://github.com/docker/awesome-compose/tree/master/official-documentation-samples/wordpress/) - When you have docker and docker-compose installed, use the instructions (and `docker-compose.yml` file) here to run Wordpress, which should then be available at <http://localhost:8000>
-
-[Here's a docker blog post about running WordPress on AWS](https://www.docker.com/blog/deploying-wordpress-to-the-cloud/)
 
 ## Development and Deployment Workflows
 
