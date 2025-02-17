@@ -71,6 +71,7 @@ Here are some things to get you started with Vagrant:
 
 Here are some useful articles about WordPress development-deployment workflows:
 
+* [Paul Truong on creating a local WordPress environment with Lando](https://paultruong.dev/blog/create-a-local-wordpress-environment-with-lando/)
 * [https://zach-adams.com/2014/09/ultimate-wordpress-development-workflow/](https://zach-adams.com/2014/09/ultimate-wordpress-development-workflow/) (Vagrant (VVV) and WordMove)
 * [http://roketco.com/log/the-ultimate-workflow-guide-for-teams-building-wordpress-sites-with-acf-timber-foundation-and-local-machines-with-remote-servers-through-vagrant-and-git/](http://roketco.com/log/the-ultimate-workflow-guide-for-teams-building-wordpress-sites-with-acf-timber-foundation-and-local-machines-with-remote-servers-through-vagrant-and-git/) (which references the WP-Sync-DB plugin: [https://github.com/wp-sync-db/wp-sync-db](https://github.com/wp-sync-db/wp-sync-db))
 
