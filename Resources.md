@@ -33,7 +33,7 @@ Here are some free options for Web hosting suitable for your CMS sites.
 
 ### Docker
 
-[Docker](https://www.docker.com/) is different from Vagrant (below) in that it does not create a full virtual machine/environment, but uses **containers** to provide parts of a development or production environment, and uses the base OS to provide the rest. You can find Docker containers for WordPress, NGINX, MySql, phpmyadmin, etc. You can use Docker to create the same containers for both local and remote environments... which is one of the main advantages.
+[Docker](https://www.docker.com/) is different from Vagrant (below) in that it does not create a full virtual machine/environment, but uses **containers** to provide parts of a development or production environment, and uses the base OS to provide the rest. You can find Docker containers for WordPress, NGINX, MySql, phpMyAdmin, etc. You can use Docker to create the same containers for both local and remote environments... which is one of the main advantages.
 
 [Docker-Compose](https://docs.docker.com/compose) is how you want to run multiple containers at once in a single system. Don't do it manually.
 
@@ -41,13 +41,13 @@ Here are some free options for Web hosting suitable for your CMS sites.
 
 [Here's a Docker blog post about running WordPress on AWS](https://www.docker.com/blog/deploying-wordpress-to-the-cloud/)
 
+[DDEV](https://ddev.com/) - "DDEV handles Docker so you and your team can focus on your work" - includes preset for WordPress.
+
 ### Vagrant
 
-> [!WARNING] 
-> Apple Silicon (M1) does NOT support VirtualBox as it's a totally different architecture (ARM instead of x86). 
-> You cannot use Vagrant on modern Macs.
+[Vagrant](http://vagrantup.com) is a tool for configuring and running Virtual Environments on your local computer. To use it, you will need [VirtualBox](https://www.virtualbox.org/) or another virtualisation provider like Parallels, VMWare.  
 
-[Vagrant](http://vagrantup.com) is a fabulous tool for configuring and running Virtual Environments on your local computer. To use it, you will need [VirtualBox](https://www.virtualbox.org/).  
+Note that Virtualbox did not support Apple Silicon (M1 etc.) for a time and Vagrant+Virtualbox solutions for Apple Silicon are uncommon.
 
 Here are some things to get you started with Vagrant:  
 
