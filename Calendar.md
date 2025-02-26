@@ -150,7 +150,10 @@ For now (this prac and assignment 1), you may work directly on the live site onl
 
 ## Prac 3 - WordPress CMS & Group Interviews
 
->**Task:** create a simple WordPress site for your startup (first assignment), either locally or hosted online; and complete the group-formation task described below.
+>**Task:** create a simple WordPress site for your startup (first assignment), either locally or hosted online; and complete the group-formation task described below. 
+
+> [!WARNING]
+> As with the assignment and project, you must not use wordpress.com, which is a different system than the 'normal' one from [WordPress.org](https://wordpress.org)
 
 >**Submit:** 
 > - A link to your WordPress site (or you can demo this to your tutor if you did it locally)
