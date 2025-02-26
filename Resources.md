@@ -27,6 +27,9 @@ Here are some free options for Web hosting suitable for your CMS sites.
 * For static (no PHP, no database) sites, you can use [GitHub Pages](https://pages.github.com/)
 * [CloudAccess.net](https://www.cloudaccess.net/about-us/school-program.html) - Many students have found this the easiest hosting for assignment 1 with free Joomla and WordPress sites for students. Use your JCU edu email address when you signup to get the free students program, otherwise your sites will expire after 30 days.
 
+> [!WARNING]
+> You must not use wordpress.com, which is a different system than the 'normal' one from [WordPress.org](https://wordpress.org) - it's not just a way to host a WordPress site.
+
 ## Local Environments
 
 [WordPress has a page about installing WordPress locally on your own computer](https://wordpress.org/documentation/article/installing-wordpress-on-your-own-computer/)
