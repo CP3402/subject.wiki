@@ -52,15 +52,13 @@ Here are some free options for Web hosting suitable for your CMS sites.
 
 Note that Virtualbox did not support Apple Silicon (M1 etc.) for a time and Vagrant+Virtualbox solutions for Apple Silicon are uncommon.
 
-Here are some things to get you started with Vagrant:  
+When reviewing any resources or examples, please check their currency. Not everything "old" is out of date, but some things may be. Here are some things to get you started with Vagrant:
 
 * [Here's a good blog post that introduces Vagrant, VVV and VV](https://webdevstudios.com/2015/01/14/getting-started-vagrant-vvv-local-development/) but it's from 2015 so may be a bit out of date regarding specifics.
 * 3 popular Vagrant configurations for Wordpress are:
-  * [WPDistillery](https://github.com/flurinduerst/WPDistillery) uses ScotchBox with WordPress installed (also getting old)
-  * Lindsay's version of WPDistillery customised to use <http://192.168.33.10:8080> for use in JCU's Mac labs: [https://github.com/lindsaymarkward/WPDistillery](https://github.com/lindsaymarkward/WPDistillery)
-  * VCCW: [http://vccw.cc/](https://github.com/vccw-team/vccw)
   * VVV: [https://github.com/Varying-Vagrant-Vagrants/VVV](https://github.com/Varying-Vagrant-Vagrants/VVV). VVV is popular (lots of stars on GitHub) but is kind of overkill for CP3402. It sets up multiple sites and is "ideal for developing themes and plugins as well as for contributing to WordPress core".
-* Here's Lindsay's [Vagrant project for running WordPress on AWS](https://github.com/lindsaymarkward/awswordpress). This is not for local environments, but deploying on AWS. Everything you can do with this you can do directly on AWS (Console) but this uses Vagrant to automate things. See the README for more details including setting up AWS, passwordless SSH and Wordmove.
+  * [WPDistillery](https://github.com/flurinduerst/WPDistillery) uses ScotchBox with WordPress installed (also getting old)
+  * VCCW: [http://vccw.cc/](https://github.com/vccw-team/vccw)
 * [https://github.com/welaika/wordmove](https://github.com/welaika/wordmove) - a handy command-line tool for copying (deploying) from your Vagrant localhost environment to other (staging/production) sites:  
     You install this IN your local environment - after `vagrant ssh`  
 
@@ -92,5 +90,8 @@ Here are some useful articles about WordPress development-deployment workflows:
 [SiteGround hosting](https://www.siteground.com/studentsprogram) is only available free if you have NOT used their free offer before. Sign up for a free account with your JCU email. You may not use it for your group project.  
     Features one-click WordPress and Joomla installations.  
     See: [how to set up SSH](https://www.siteground.com/tutorials/ssh)
+
+[Here's Lindsay's Vagrant project for running WordPress on AWS](https://github.com/lindsaymarkward/awswordpress)  
+This is not for local environments, but deploying on AWS. Everything you can do with this you can do directly on AWS (Console) but this uses Vagrant to automate things. See the README for more details including setting up AWS, passwordless SSH and Wordmove.
 
 </details>
