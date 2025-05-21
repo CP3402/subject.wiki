@@ -185,7 +185,9 @@ Continue to work on your sites according to the assignment requirements (e.g., h
 ## Prac 5 - WordPress Child Themes
 
 >**Task:** using either your first assignment or another WordPress site, create a child theme with at least 6 visible customisations.  
-> This week, create a post on your LinkedIn profile that outlines one lesson you've learned to date in this subject. You can make up something new, or copy something from your learning journal. Edit it to suit your public audience. Don't have a LinkedIn profile? Now is the time to make one... and [here's why.](https://www.australiancareersservice.com.au/industry-news/five-reasons-linkedin)
+> This week, create a post on your LinkedIn profile that outlines one lesson you've learned to date in this subject. You can make up something new, or copy something from your learning journal. Edit it to suit your public audience and aim for something... what message do you want to send about yourself? How do you want readers to think of you?  
+Don't have a LinkedIn profile? Now is the time to make one... and [here's why.](https://www.australiancareersservice.com.au/industry-news/five-reasons-linkedin)  
+If you have a good reason for not wanting to use or post on LinkedIn, then discuss this with your lecturer. We want you to do this, but we do not enforce it. If you don't post on LinkedIn, then you need to provide a similar "post" for this practical - something that would work appropriately as a LinkedIn post.
 
 >**Submit:** 
 > - Upload a zip file of your child theme
