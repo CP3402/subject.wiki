@@ -110,7 +110,7 @@ See the separate Wiki page on [[Learning Journals]]
 
 ## Prac 1 - Basic Web Design
 
->**Task:** Your task in the first prac is to make a _very_ simple website for your _startup business_ for assignment 1 and publish it online (submit the URL). The site should have at least 3 pages (or sections for a single-page design) and contain enough content that a reasonable person would understand your startup business; including text and images.
+>**Task:** Your task in the first prac is to make a _very_ simple website for your _startup business_ for assignment 1 and publish it online (submit the URL). The site should have at least 3 pages (or sections for a single-page design) and contain enough content that a reasonable person would understand your startup business; including text and images. You will continue with this same startup idea for your assignment, so the more you do here, the more you've already done for assignment 1. You are welcome to change your idea if you want.
 
 >**Submit:** 
 > - A link to your simple website
