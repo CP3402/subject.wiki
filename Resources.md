@@ -1,13 +1,16 @@
 
+> [!IMPORTANT]
+> Check dates and versions on any of these resources to judge whether they are suitable for you.  
+> Not everything that is "old" is useless.  
+> Not everything will be right for your OS or experience or...  
+> You are expected to make considered judgements by learning and trying a range of options.
+
 ## Learning Resources
 
-At [https://www.linkedin.com/learning/](https://www.linkedin.com/learning/), you will find most of the WordPress learning resources you will need in the subject, and more. Make sure that you schedule your time each week to watch and practise. [JCU details about accessing via SSO can be found here](https://www.jcu.edu.au/library/learn/linkedinlearning)
+[https://www.linkedin.com/learning/](https://www.linkedin.com/learning/) - here you will find most of the WordPress learning resources you will need in the subject, and more. Make sure that you schedule your time each week to watch and practise.  
+[JCU details about accessing via SSO can be found here](https://www.jcu.edu.au/library/learn/linkedinlearning)
 
 You can find lots of online resources. Consider the [ACS Newsletter (here's an article on DevOps)](https://ia.acs.org.au/content/ia/article/2021/devops--recruit-internally-and-upskill-.html) and other industry publications, sites, etc.
-
-Check dates and versions on any of these resources to judge whether they are suitable for you.  
-Not everything that is 'old' is useless.  
-Not everything will be right for your OS or experience or... you need to make considered judgements by learning and trying a range of options.
 
 In addition to the technical learning like WordPress, web design, etc. the subject has a strong focus on employability.  
 Take the time to learn what you need to make yourself more employable.
@@ -36,7 +39,8 @@ Here are some free options for Web hosting suitable for your CMS sites.
 
 ### Docker
 
-[Docker](https://www.docker.com/) is different from Vagrant (below) in that it does not create a full virtual machine/environment, but uses **containers** to provide parts of a development or production environment, and uses the base OS to provide the rest. You can find Docker containers for WordPress, NGINX, MySql, phpMyAdmin, etc. You can use Docker to create the same containers for both local and remote environments... which is one of the main advantages.
+Our first recommendation for a local environment is [Docker](https://www.docker.com/).  
+Docker differs from Vagrant (below) in that it does not create a full virtual machine/environment, but uses **containers** to provide parts of a development or production environment, and uses the base OS to provide the rest. You can find Docker containers for WordPress, NGINX, MySql, phpMyAdmin, etc. You can use Docker to create the same containers for both local and remote environments... which is one of the main advantages.
 
 [Docker-Compose](https://docs.docker.com/compose) is how you want to run multiple containers at once in a single system. Don't do it manually.
 
@@ -48,25 +52,12 @@ Here are some free options for Web hosting suitable for your CMS sites.
 
 ### Vagrant
 
-[Vagrant](http://vagrantup.com) is a tool for configuring and running Virtual Environments on your local computer. To use it, you will need [VirtualBox](https://www.virtualbox.org/) or another virtualisation provider like Parallels, VMWare.  
-
 Note that Virtualbox did not support Apple Silicon (M1 etc.) for a time and Vagrant+Virtualbox solutions for Apple Silicon are uncommon.
 
-When reviewing any resources or examples, please check their currency. Not everything "old" is out of date, but some things may be. Here are some things to get you started with Vagrant:
+[Vagrant](http://vagrantup.com) is a tool for configuring and running Virtual Environments on your local computer. To use it, you will need [VirtualBox](https://www.virtualbox.org/) or another virtualisation provider like Parallels, VMWare.  
 
-* [Here's a good blog post that introduces Vagrant, VVV and VV](https://webdevstudios.com/2015/01/14/getting-started-vagrant-vvv-local-development/) but it's from 2015 so may be a bit out of date regarding specifics.
-* 3 popular Vagrant configurations for Wordpress are:
-  * VVV: [https://github.com/Varying-Vagrant-Vagrants/VVV](https://github.com/Varying-Vagrant-Vagrants/VVV). VVV is popular (lots of stars on GitHub) but is kind of overkill for CP3402. It sets up multiple sites and is "ideal for developing themes and plugins as well as for contributing to WordPress core".
-  * [WPDistillery](https://github.com/flurinduerst/WPDistillery) uses ScotchBox with WordPress installed (also getting old)
-  * VCCW: [http://vccw.cc/](https://github.com/vccw-team/vccw)
-* [https://github.com/welaika/wordmove](https://github.com/welaika/wordmove) - a handy command-line tool for copying (deploying) from your Vagrant localhost environment to other (staging/production) sites:  
-    You install this IN your local environment - after `vagrant ssh`  
-
-    **Note:** if you are using VVV with ruby 2.4, you need to run `rvm group add rvm "$USER"` then log out and back in again _before_ installing wordmove.  
-    If you get an error something like `"sql_adapter.rb:44:in gsub!': invalid byte sequence in US-ASCII"`, edit your `.profile` file as described in the [Wordmove wiki](https://github.com/welaika/wordmove/wiki/invalid-byte-sequence-in-UTF-8-while-pushing---pulling-db)</div>
-
-* [vagrantmanager.com](http://vagrantmanager.com) - Mac GUI for managing Vagrant boxes
-* [ScotchBox](https://github.com/scotch-io/scotch-box) - A popular (but somewhat out-of-date) Vagrant box for a more generic Web server (LAMP stack; no CMS installed)
+* VVV: [https://github.com/Varying-Vagrant-Vagrants/VVV](https://github.com/Varying-Vagrant-Vagrants/VVV). VVV is popular (lots of stars on GitHub) and up-to-date. It is good but more than we need for CP3402. It sets up multiple sites and is "ideal for developing themes and plugins as well as for contributing to WordPress core".
+* [Here's a good blog post that introduces Vagrant, VVV and VV](https://webdevstudios.com/2015/01/14/getting-started-vagrant-vvv-local-development/). It's from 2015 so may be a bit out of date regarding specifics.
 
 ## Development and Deployment Workflows
 
@@ -78,18 +69,29 @@ Here are some useful articles about WordPress development-deployment workflows:
 
 ## Database Tools
 
-* [(Mac only) Sequel Pro](https://www.sequelpro.com/)
+* [Adminer](https://www.adminer.org/en/), which you can run as a Docker container
 * [(Windows and Mac) MySql Workbench](https://dev.mysql.com/downloads/workbench)
+* [(Mac only) Sequel Pro](https://www.sequelpro.com/)
 
 <details>
 <summary>
     <h2>Other - click to reveal</h2>
-    <p>The resources in this last section are likely not so useful anymore, but here for reference and posterity.</p>
+    <p>The resources in this last section are mostly out of date, so not very useful anymore. They are still here for reference and posterity. Some people may still find them useful.</p>
 </summary>
 
 [SiteGround hosting](https://www.siteground.com/studentsprogram) is only available free if you have NOT used their free offer before. Sign up for a free account with your JCU email. You may not use it for your group project.  
     Features one-click WordPress and Joomla installations.  
     See: [how to set up SSH](https://www.siteground.com/tutorials/ssh)
+
+* [WPDistillery](https://github.com/flurinduerst/WPDistillery) uses ScotchBox with WordPress installed (also getting old)
+* [vagrantmanager.com](http://vagrantmanager.com) - Mac GUI for managing Vagrant boxes
+* [ScotchBox](https://github.com/scotch-io/scotch-box) - A popular (but somewhat out-of-date) Vagrant box for a more generic Web server (LAMP stack; no CMS installed)
+* VCCW: [http://vccw.cc/](https://github.com/vccw-team/vccw)
+* [https://github.com/welaika/wordmove](https://github.com/welaika/wordmove) - a handy command-line tool for copying (deploying) from your Vagrant localhost environment to other (staging/production) sites:  
+    You install this IN your local environment - after `vagrant ssh`  
+
+    **Note:** if you are using VVV with ruby 2.4, you need to run `rvm group add rvm "$USER"` then log out and back in again _before_ installing wordmove.  
+    If you get an error something like `"sql_adapter.rb:44:in gsub!': invalid byte sequence in US-ASCII"`, edit your `.profile` file as described in the [Wordmove wiki](https://github.com/welaika/wordmove/wiki/invalid-byte-sequence-in-UTF-8-while-pushing---pulling-db)
 
 [Here's Lindsay's Vagrant project for running WordPress on AWS](https://github.com/lindsaymarkward/awswordpress)  
 This is not for local environments, but deploying on AWS. Everything you can do with this you can do directly on AWS (Console) but this uses Vagrant to automate things. See the README for more details including setting up AWS, passwordless SSH and Wordmove.
