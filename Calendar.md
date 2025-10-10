@@ -103,7 +103,7 @@ See the separate Wiki page on [[Learning Journals]]
 
 **Relevance to Assessment:** _Assignments, Practicals_  
 **Learning Resources:** [WordPress: Developing Secure Sites](https://www.linkedin.com/learning/wordpress-developing-secure-sites)  
-**Practical:** [Presentation Rehearsal](#prac-10---presentation-rehearsals)
+**Practical:** Project work
 
 
 # Practicals
@@ -275,17 +275,41 @@ If you like, you can fork [The Advice Shop site](https://github.com/lindsaymarkw
 
 **DON'T FORGET to do your group work too!!**
 
-## Prac 8 - Learning Experiments
+## Prac 8 - Learning Experiment & Presentation Rehearsal
 
 > **Submit:** 
+> - A link to your video of your rehearsal (you could publish the video on YouTube and leave it "unlisted")  
 > - A link to your learning journal entry containing write-up of your learning experiment. It's fine to use a different, more suitable, format for your journal entry this week. Use whatever works best for you and suits your content.
 
-For this week, do some kind of **"learning experiment"** (or experiments). Use some form of the scientific method with a theory and test.  
+### Learning Experiment
+
+This week, do some kind of **"learning experiment"** (or experiments). Use some form of the scientific method with a theory and test.  
 Determine a hypothesis you have about a learning activity or method that you think might help you learn better than in previous weeks. This must be testable.  
 Determine a test that would allow you to prove or disprove your hypothesis.  
-Explain the hypothesis, test, and results, in the "Learning Activities" section in sufficient detail that someone else could read, understand and follow your test(s).
-
+Explain the hypothesis, test, and results, in your journal "Learning Activities" section in sufficient detail that someone else could read, understand and follow your test(s).  
 As usual, describe your learning insights in the final section of your journal.
+
+Here's a simple example of an experiment following the scientific process:
+
+* **Hypothesis**: More sunlight increases tomato plant growth.  
+* **Experiment**: Grow plants with 2, 6, and 10 hours of sunlight daily. Measure height over 8 weeks.
+* **Result**: Compare growth between groups. If plants have grown more with more sunlight, the hypothesis is true.
+
+### Presentation Rehearsal
+
+This may seem early, but it's helpful for you to prepare for your presentation at this stage. You should already be using your modern collaborative development and deployment workflow, so you just need to describe and demonstrate it. If you have not sorted this out yet, then you must do so now before it's too late.  
+
+Record a draft version of your final presentation. Don't worry if your presentation is not "finished" at this stage. It's OK to do a short presentation for the rehearsal. You can start rehearsing with an unfinished plan or slide deck, and you will discover where your gaps are. The more you rehearse, the better you'll be.
+
+Aim to run through your presentation multiple times. After each time, discuss the areas that need improvement, then improve those and rehearse again. Use the assignment document for details of requirements and expectations. As you evaluate your group's practice presentation, you can "mark" them with the supplied rubric - to help identify areas to work on.
+
+Consider the following checks and adjust anything you need to:  
+ 
+* Do your microphones sound clear?
+* Is your video clear with good lighting? 
+* Is your screen easy to see on video? You might need to increase the font size or hide extra toolbars, etc.
+* Do you have a _realistic demonstration_ of your workflow?
+* Can you describe the choices you made when considering different options for your workflow?
 
 ## Prac 9 - Sass
 
@@ -302,26 +326,9 @@ As usual, describe your learning insights in the final section of your journal.
 - mixins
 - extend/inheritance
 
-**DON'T FORGET to do your group work too!!**
+## Prac 10 - Project Work 
 
-## Prac 10 - Presentation Rehearsals
-
->**Task:** stand-up meeting + group rehearsal of presentation
-
->**Submit:** 
-> - A link to your video of your rehearsal (you could publish the video on YouTube and leave it "unlisted")
-> - A link to your learning journal entry 
-
-The week before your presentation, you should do a "tech check" (make sure your laptop works on the equipment and test what you want to display so it's easy for everyone to see) and run through a practice of your presentation. Don't worry if your presentation is not "finished" at this stage. You can start rehearsing with an unfinished plan or slide deck, and you will more readily see where your gaps are. The more you rehearse, the better you'll be.
-
-Aim to run through your presentation 3 times. After each time, discuss the areas that need improvement, then improve those and rehearse again. Use the assignment document for details of requirements and expectations. As you evaluate your group's practice presentations, you can "mark" them with the supplied rubric - to help identify areas to work on.
-
-Practise making a video and checking your time matches the duration requirements.  
-Do your microphones sound clear, cameras work well, lighting OK?  
-
-Remember to plan and practise a _realistic demonstration_.
-
-See the assignment document for all presentation details.
+Work on finalising your assessment items. 
 
 
 © Lindsay Ward, [James Cook University](http://www.jcu.edu.au/)
