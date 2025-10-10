@@ -328,7 +328,8 @@ Consider the following checks and adjust anything you need to:
 
 ## Prac 10 - Project Work 
 
-Work on finalising your assessment items. 
+Work on finalising your assessment items.  
+There is nothing to submit for prac 10.
 
 
 © Lindsay Ward, [James Cook University](http://www.jcu.edu.au/)
