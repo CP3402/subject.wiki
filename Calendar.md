@@ -14,12 +14,13 @@ The weekly schedule is planned so that you (in order):
 
 PowerPoint lecture notes and video recordings can all be found on [LearnJCU](https://learnjcu.jcu.edu.au).
 
-## Practical Submissions
+## Practicals Portfolio
 
-Each week, you will receive a mark for participating in these practical sessions effectively and achieving the goals (tasks) set for you.
+Each week, submit an entry in your LearnJCU Practicals Portfolio.  
+This entry should contain:
 
-Ensure that you upload your practical work and a link to your completed journal entry before the due date each week.  
-You do need to complete a learning journal entry every week.
+- your practical work (usually files to upload or a link to something)
+- a link to your completed journal entry on GitHub
 
 ### Learning Journals
 
