@@ -316,16 +316,15 @@ Consider the following checks and adjust anything you need to:
 
 >**Task:** demonstrate your ability to use Sass and a suitable workflow (preferably automated) for creating CSS in a simple new website (not WordPress). Again, the content of the page/site is up to you but it must be original and cannot come from some Sass tutorial.
 
->**Submit:** 
-> - Upload all the files needed as part of your Sass+site including any required for your workflow (e.g., your scss file, html file/s, any setup files for something like Gulp/Grunt, etc.)
-> - A link to your learning journal entry 
-
-**You must demonstrate (at least):**
+**You should practise at least:**
 
 - variables
 - nesting
 - mixins
 - extend/inheritance
+
+**There is nothing to submit for prac 9.** 
+ 
 
 ## Prac 10 - Project Work 
 
