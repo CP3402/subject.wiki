@@ -314,9 +314,9 @@ Consider the following checks and adjust anything you need to:
 
 ## Prac 9 - Sass
 
->**Task:** demonstrate your ability to use Sass and a suitable workflow (preferably automated) for creating CSS in a simple new website (not WordPress). Again, the content of the page/site is up to you but it must be original and cannot come from some Sass tutorial.
+This week you should practise using Sass and a suitable workflow (preferably automated) for creating CSS in a simple new website (not WordPress). The content of the page/site is up to you but make it original, not just from some Sass tutorial.
 
-**You should practise at least:**
+You should practise at least:
 
 - variables
 - nesting
