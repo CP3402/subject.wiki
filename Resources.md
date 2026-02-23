@@ -28,7 +28,7 @@ Here are some free options for Web hosting suitable for your CMS sites.
 * [Microsoft Azure](https://azure.microsoft.com/en-us/free/students/) - with $100 credit for students
 * [Google Cloud Platform](https://cloud.google.com/free)  
 * For static (no PHP, no database) sites, you can use [GitHub Pages](https://pages.github.com/)
-* [CloudAccess.net](https://www.cloudaccess.net/about-us/school-program.html) - Many students have found this the easiest hosting for assignment 1 with free Joomla and WordPress sites for students. Use your JCU edu email address when you signup to get the free students program, otherwise your sites will expire after 30 days.
+* [CloudAccess.net](https://www.cloudaccess.net) - Many students have found this the easiest hosting for assignment 1 with free Joomla and WordPress sites. (Use your JCU edu email address when you signup to get the free students program, otherwise your sites will expire after 30 days... Note: this has changed and you only get 30 days. Also, CloudAccess does not provide SSH access for the free plan, so it's not suitable for the main project.)
 
 > [!WARNING]
 > You must not use wordpress.com, which is a different system than the 'normal' one from [WordPress.org](https://wordpress.org) - it's not just a way to host a WordPress site.
