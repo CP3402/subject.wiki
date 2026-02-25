@@ -67,6 +67,12 @@ Here are some useful articles about WordPress development-deployment workflows:
 * [https://zach-adams.com/2014/09/ultimate-wordpress-development-workflow/](https://zach-adams.com/2014/09/ultimate-wordpress-development-workflow/) (Vagrant (VVV) and WordMove)
 * [http://roketco.com/log/the-ultimate-workflow-guide-for-teams-building-wordpress-sites-with-acf-timber-foundation-and-local-machines-with-remote-servers-through-vagrant-and-git/](http://roketco.com/log/the-ultimate-workflow-guide-for-teams-building-wordpress-sites-with-acf-timber-foundation-and-local-machines-with-remote-servers-through-vagrant-and-git/) (which references the WP-Sync-DB plugin: [https://github.com/wp-sync-db/wp-sync-db](https://github.com/wp-sync-db/wp-sync-db))
 
+There are some useful WordPress plugins to help with migration between sites, including:
+
+* [All-in-One WP Migration and Backup](https://wordpress.org/plugins/all-in-one-wp-migration/)
+* [WP Migrate Lite](https://wordpress.org/plugins/wp-migrate-db/)
+* ... search the [plugin database](https://wordpress.org/plugins) for more and try some out
+
 ## Database Tools
 
 * [Adminer](https://www.adminer.org/en/), which you can run as a Docker container
