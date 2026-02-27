@@ -1,19 +1,17 @@
-
-> [!IMPORTANT]
+> [!NOTE]
 > Check dates and versions on any of these resources to judge whether they are suitable for you.  
 > Not everything that is "old" is useless.  
-> Not everything will be right for your OS or experience or...  
+> Not everything will be right for your OS or experience or interest or...  
 > You are expected to make considered judgements by learning and trying a range of options.
 
 ## Learning Resources
 
-[https://www.linkedin.com/learning/](https://www.linkedin.com/learning/) - here you will find most of the WordPress learning resources you will need in the subject, and more. Make sure that you schedule your time each week to watch and practise.  
-[JCU details about accessing via SSO can be found here](https://www.jcu.edu.au/library/learn/linkedinlearning)
+[LinkedIn Learning (access via JCU SSO](https://www.jcu.edu.au/library/learn/linkedinlearning) - Here you will find most of the WordPress learning resources you will need in the subject, and more. Make sure that you schedule time each week to watch and practise.  
+
 
 You can find lots of online resources. Consider the [ACS Newsletter (here's an article on DevOps)](https://ia.acs.org.au/content/ia/article/2021/devops--recruit-internally-and-upskill-.html) and other industry publications, sites, etc.
 
-In addition to the technical learning like WordPress, web design, etc. the subject has a strong focus on employability.  
-Take the time to learn what you need to make yourself more employable.
+In addition to the technical learning like WordPress, web design, etc. the subject has a strong focus on employability. Take the time to learn what you need to make yourself more employable.
 
 - [JCU's Employability Edge](https://www.jcu.edu.au/employability-edge)
 
@@ -29,7 +27,7 @@ Here are some free options for Web hosting suitable for your CMS sites.
 * [Microsoft Azure](https://azure.microsoft.com/en-us/free/students/) - with $100 credit for students
 * [Google Cloud Platform](https://cloud.google.com/free)  
 * For static (no PHP, no database) sites, you can use [GitHub Pages](https://pages.github.com/)
-* [CloudAccess.net](https://www.cloudaccess.net) - Many students have found this the easiest hosting for assignment 1 with free Joomla and WordPress sites. (Use your JCU edu email address when you signup to get the free students program, otherwise your sites will expire after 30 days... Note: this has changed and you only get 30 days. Also, CloudAccess does not provide SSH access for the free plan, so it's not suitable for the main project.)
+* [CloudAccess.net](https://www.cloudaccess.net) - Many students have found this an easy host for assignment 1 with Joomla and WordPress sites free for 30 days. (Use your JCU edu email address when you signup. CloudAccess does not provide SSH access for the free plan, so it's not suitable for the main project.)
 
 > [!WARNING]
 > You must not use wordpress.com, which is a different system than the 'normal' one from [WordPress.org](https://wordpress.org) - it's not just a way to host a WordPress site.
