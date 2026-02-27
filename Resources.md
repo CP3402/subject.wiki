@@ -17,6 +17,7 @@ Take the time to learn what you need to make yourself more employable.
 
 - [JCU's Employability Edge](https://www.jcu.edu.au/employability-edge)
 
+For CP5637 Masters students: [https://www.linkedin.com/learning/custom-wordpress-plugins-design-develop-and-distribute](Custom WordPress Plugins: Design, Develop, and Distribute)
 
 ## Hosting
 
@@ -47,6 +48,9 @@ Docker differs from Vagrant (below) in that it does not create a full virtual ma
 [Quickstart: Compose and WordPress](https://github.com/docker/awesome-compose/tree/master/official-documentation-samples/wordpress/) - When you have docker and docker-compose installed, use the instructions (and `docker-compose.yml` file) here to run Wordpress, which should then be available at <http://localhost:8000>
 
 [Here's a Docker blog post about running WordPress on AWS](https://www.docker.com/blog/deploying-wordpress-to-the-cloud/)
+
+[WordPress Development with Docker: A Complete Setup Guide (2025)](https://dev.to/caffinecoder54/wordpress-development-with-docker-a-complete-setup-guide-24cb)
+
 
 [DDEV](https://ddev.com/) - "DDEV handles Docker so you and your team can focus on your work" - includes preset for WordPress.
 
