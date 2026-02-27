@@ -35,13 +35,13 @@ See the separate Wiki page on [[Learning Journals]]
 ## Week 2 - Overview of CMSs
  
 **Relevance to Assessment:** _Assignments, Practicals_  
-**Learning Resources:** [WordPress Essential Training](https://www.linkedin.com/learning/wordpress-5-essential-training/wordpress-an-introduction)  
+**Learning Resources:** [WordPress Essential Training](https://www.linkedin.com/learning/wordpress-essential-training-24651128) (Learn as much as you need to about Joomla for this week's work. We suggest starting learning WordPress early so you're ready to use it next week.)  
 **Practical:** [Joomla CMS](#prac-2---joomla-cms)
 
 ## Week 3 - WordPress: installation, settings, content, navigation, using themes and plugins
 
 **Relevance to Assessment:** _Assignments, Practicals_  
-**Learning Resources:** [WordPress Workflows](https://www.linkedin.com/learning/wordpress-workflows-2015)  
+**Learning Resources:** [WordPress Workflows (2020)](https://www.linkedin.com/learning/wordpress-workflows-2)  
 **Practical:** [WordPress CMS & Group Interviews](#prac-3---wordpress-cms--group-interviews)
 
 ## Week 4 - Development and deployment workflows
@@ -51,7 +51,7 @@ See the separate Wiki page on [[Learning Journals]]
 
 - [Mapping the Modern Web Design Process](https://www.linkedin.com/learning/mapping-the-modern-web-design-process)
 - [Version Control for Everyone](https://www.linkedin.com/learning/version-control-for-everyone-2)
-- [Migrating WordPress with WP Migrate DB and DB pro](https://www.linkedin.com/learning/migrating-wordpress-with-wp-migrate-db-and-db-pro)
+- [WordPress Migration](https://www.linkedin.com/learning/wordpress-migration)
 
 **Practical:** [Local Development & Deployment](#prac-4---local-development--deployment)
 
@@ -78,7 +78,7 @@ See the separate Wiki page on [[Learning Journals]]
 **Relevance to Assessment:** _Assignments, Practicals_  
 **Learning Resources:**
 
-- [Introducing PHP](https://www.linkedin.com/learning/learning-php-2)
+- [Introducing PHP](https://www.linkedin.com/learning/learning-php-4)
 - [PHP with MySQL Essential Training](https://www.linkedin.com/learning/php-with-mysql-essential-training-1-the-basics)
 
 **Practical:** [PHP](#prac-7---php) & [Group Project Work](#pracs-7-10---group-project-work)  
@@ -89,21 +89,21 @@ See the separate Wiki page on [[Learning Journals]]
 **Relevance to Assessment:** _Assignments, Practicals_  
 **Learning Resources:**
 
-- [WordPress: Building Themes from Scratch Using Underscores](https://www.linkedin.com/learning/wordpress-building-themes-from-scratch-using-underscores-2/welcome) or [WordPress: Building Progressive Themes with WP Rig](https://www.linkedin.com/learning/wordpress-building-progressive-themes-with-wp-rig-2)
-- [DRY Development](https://www.lynda.com/WordPress-tutorials/WordPress-Developer-Tips-DRY-Development/174281-2.html)
+- [WordPress: Building Themes from Scratch Using Underscores](https://www.linkedin.com/learning/wordpress-building-themes-from-scratch-using-underscores-2) or [WordPress: Building Progressive Themes with WP Rig](https://www.linkedin.com/learning/wordpress-building-progressive-themes-with-wp-rig-2)
+
 
 **Practical:** [Learning Experiments](#prac-8---learning-experiments) 
 
 ## Week 9 - CSS pre-processing with Sass
 
 **Relevance to Assessment:** _Assignments, Practicals_  
-**Learning Resources:** [Sass Essential Training](https://www.linkedin.com/learning/sass-essential-training/)  
+**Learning Resources:** [Sass Essential Training](https://www.linkedin.com/learning/sass-essential-training-15630917)  
 **Practical:** [Sass](#prac-9---sass) 
 
 ## Week 10 - Securing WordPress
 
 **Relevance to Assessment:** _Assignments, Practicals_  
-**Learning Resources:** [WordPress: Developing Secure Sites](https://www.linkedin.com/learning/wordpress-developing-secure-sites)  
+**Learning Resources:** [WordPress: Developing Secure Sites](https://www.linkedin.com/learning/programming-foundations-web-security-22680062)  
 **Practical:** Project work
 
 
