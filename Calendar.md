@@ -78,7 +78,8 @@ See the separate Wiki page on [[Learning Journals]]
 **Relevance to Assessment:** _Assignments, Practicals_  
 **Learning Resources:**
 
-- [Introducing PHP](https://www.linkedin.com/learning/learning-php-4)
+- [PHP for WordPress](https://www.linkedin.com/learning/php-for-wordpress-24300129) 
+- (For more complete PHP learning: [Introducing PHP](https://www.linkedin.com/learning/learning-php-4))
 - [PHP with MySQL Essential Training](https://www.linkedin.com/learning/php-with-mysql-essential-training-1-the-basics)
 
 **Practical:** [PHP](#prac-7---php) & [Group Project Work](#pracs-7-10---group-project-work)  
