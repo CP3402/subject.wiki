@@ -34,11 +34,9 @@ Here are some free options for Web hosting suitable for your CMS sites.
 
 ## Local Environments
 
-[WordPress has a page about installing WordPress locally on your own computer](https://wordpress.org/documentation/article/installing-wordpress-on-your-own-computer/)
-
 ### Docker
 
-Our first recommendation for a local environment is [Docker](https://www.docker.com/).  
+Our primary recommendation for a local environment is [Docker](https://www.docker.com/).  
 Docker differs from Vagrant (below) in that it does not create a full virtual machine/environment, but uses **containers** to provide parts of a development or production environment, and uses the base OS to provide the rest. You can find Docker containers for WordPress, NGINX, MySql, phpMyAdmin, etc. You can use Docker to create the same containers for both local and remote environments... which is one of the main advantages.
 
 [Docker-Compose](https://docs.docker.com/compose) is how you want to run multiple containers at once in a single system. Don't do it manually.
@@ -48,7 +46,6 @@ Docker differs from Vagrant (below) in that it does not create a full virtual ma
 [Here's a Docker blog post about running WordPress on AWS](https://www.docker.com/blog/deploying-wordpress-to-the-cloud/)
 
 [WordPress Development with Docker: A Complete Setup Guide (2025)](https://dev.to/caffinecoder54/wordpress-development-with-docker-a-complete-setup-guide-24cb)
-
 
 [DDEV](https://ddev.com/) - "DDEV handles Docker so you and your team can focus on your work" - includes preset for WordPress.
 
@@ -60,6 +57,13 @@ Note that Virtualbox did not support Apple Silicon (M1 etc.) for a time and Vagr
 
 * VVV: [https://github.com/Varying-Vagrant-Vagrants/VVV](https://github.com/Varying-Vagrant-Vagrants/VVV). VVV is popular (lots of stars on GitHub) and up-to-date. It is good but more than we need for CP3402. It sets up multiple sites and is "ideal for developing themes and plugins as well as for contributing to WordPress core".
 * [Here's a good blog post that introduces Vagrant, VVV and VV](https://webdevstudios.com/2015/01/14/getting-started-vagrant-vvv-local-development/). It's from 2015 so may be a bit out of date regarding specifics.
+
+### More Local Hosting Options
+
+[WordPress has a page about installing WordPress locally on your own computer](https://wordpress.org/documentation/article/installing-wordpress-on-your-own-computer/)
+
+[Local](https://localwp.com) calls itself "The #1 local WordPress® development tool - An effortless way to develop WordPress sites locally"
+
 
 ## Development and Deployment Workflows
 
