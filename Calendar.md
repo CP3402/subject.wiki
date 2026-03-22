@@ -92,7 +92,7 @@ See the separate Wiki page on [[Learning Journals]]
 - [WordPress: Building Themes from Scratch Using Underscores](https://www.linkedin.com/learning/wordpress-building-themes-from-scratch-using-underscores-2) or [WordPress: Building Progressive Themes with WP Rig](https://www.linkedin.com/learning/wordpress-building-progressive-themes-with-wp-rig-2)
 
 
-**Practical:** [Learning Experiments](#prac-8---learning-experiments) 
+**Practical:** [Learning Experiments](#prac-8---learning-experiment--presentation-rehearsal) 
 
 ## Week 9 - CSS pre-processing with Sass
 
