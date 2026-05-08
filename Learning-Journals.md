@@ -39,7 +39,7 @@ Remember, this is a "learning journal" not just a record of all the things you d
 > [!Important]
 > We want you to notice how long you spend *learning*. If you get everything done with your existing understanding or guesswork, then your "estimated hours" will be close to zero. Are you OK with this? Perhaps you're "winging it" too much and not getting the most out of the subject. 
 
-- These first sections can be brief, but the last two sections require you to reflect, think and write clearly what your insights were. Use complete sentences and record your insights so that you will understand them when you read them again in a few weeks.
+These first sections can be brief, but the last two sections require you to reflect, think and write clearly what your insights were. Use complete sentences and record your insights so that you will understand them when you read them again in a few weeks.
 
 ### Content Insights
 
