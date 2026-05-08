@@ -1,14 +1,19 @@
 The goals of your journal are:
 
-- For you to improve your learning processes and self-reflection, and to focus on developing skills that will make you more employable - both in terms of CMS and generally
-- For staff to see clear evidence of your learning activities including appropriate "time on task" and thoughtful insights, in order to reward you with the practical marks you deserve for your efforts.
+- **Subject Learning outcome: Manage self-directed professional learning to develop skills and increase employability**
+- Improve your learning processes and self-reflection
+- Develop skills that will make you more employable - both in terms of CMS and generally
+- and for staff to see clear evidence of your learning activities including appropriate "time on task" and thoughtful insights, in order to reward you with the practical marks you deserve for your efforts.
 
 Create your Learning Journal as a separate **GitHub repo** (with nothing else in it) and do each week's entry as a new markdown (.md) file.  
-For each prac submission, submit the link directly to the week's entry (not the repo, but the page).  
 
-Part of the learning for this task is to get familiar with [Markdown](https://daringfireball.net/projects/markdown/), which you will use for project documentation (and of course, in industry). So, use proper headings, dot-points, etc.
+[Use this provided template file for each entry](../../blob/master/journal-template.md)
+  
+For each prac submission, submit the link directly to the week's entry (not a link to the repo, but to the markdown file).  
 
-For each week, complete an entry in your journal that includes at least the following sections (headings):
+Part of the learning for this task is to get familiar with [markdown](https://daringfireball.net/projects/markdown/), which you will use for project documentation (and of course, in industry). So, use proper headings, dot-points, etc.
+
+Each week, complete an entry in your journal that includes the following sections (complete the template):
 
 - Week
 - Learning Activities & Resources
